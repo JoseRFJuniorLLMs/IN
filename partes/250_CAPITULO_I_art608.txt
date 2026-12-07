@@ -1,0 +1,23 @@
+Parte 250. Continuação. CAPÍTULO I. DO PAGAMENTO DE BENEFÍCIO.
+
+Artigo 608. O pagamento dos benefícios obedecerá aos seguintes critérios:
+I - com renda mensal superior a um salário mínimo, do primeiro ao quinto dia útil do mês subsequente ao de sua competência, observada a distribuição proporcional do número de beneficiários por dia de pagamento; e
+II - com renda mensal no valor de até um salário mínimo, serão pagos no período compreendido entre o quinto dia útil que anteceder o final do mês de sua competência e o quinto dia útil do mês subsequente, observada a distribuição proporcional dos beneficiários por dia de pagamento.
+Parágrafo 1º Para os efeitos deste artigo, considera-se dia útil aquele de expediente bancário com horário normal de atendimento.
+Parágrafo 2º Independentemente da modalidade de pagamento, será obrigatória a inclusão do número do CPF do titular, do representante legal e do procurador no Sistema Informatizado de Benefícios.
+Parágrafo 3º O titular de benefício de aposentadoria, independentemente de sua espécie, ou de pensão por morte concedida pelo RGPS, poderá autorizar, de forma irrevogável e irretratável, que a instituição financeira na qual receba o seu benefício retenha valores referentes ao pagamento mensal de empréstimos e operações de cartões por ela concedidos, quando previstos em contrato, para fins de amortização, observadas as normas editadas pelo INSS.
+
+Artigo 609. Os benefícios poderão ser pagos por meio de cartão magnético, conta de depósitos (conta corrente ou poupança) em nome do titular do benefício, ou através de provisionamento no Órgão Pagador - OP da empresa acordante, previamente cadastrado no momento da celebração do acordo.
+Parágrafo 1º O pagamento através de cartão magnético será um procedimento usual, não sendo permitida ao beneficiário, neste caso, a opção pelo banco de recebimento.
+Parágrafo 2º No momento da inclusão do benefício na base de dados do sistema informatizado, o crédito do beneficiário será direcionado à rede bancária de acordo com as regras definidas em contrato firmado entre o INSS e as instituições financeiras.
+Parágrafo 3º Para receber o pagamento de um benefício em conta de depósitos, o banco destinatário do crédito deverá ter participado do lote do pregão da folha ou do estoque de pagamentos que contemplou esse benefício.
+Parágrafo 4º Em caso de benefício sem representante legal, o titular deverá indicar conta de depósitos individual.
+Parágrafo 5º No caso de benefício com representante legal, a conta de depósitos deverá ser conjunta, em nome do titular do benefício e de seu representante legal, podendo o titular do benefício ser o primeiro ou segundo titular da conta.
+Parágrafo 6º A alteração do meio de pagamento para conta de depósitos é de inteira responsabilidade da instituição financeira que a efetuou, devendo a mesma manter os registros da operação para fiscalização pelo INSS.
+
+Artigo 610. O primeiro pagamento de benefício após a concessão será sempre realizado por meio de cartão magnético ou, eventualmente, de crédito especial, salvo nos casos de benefícios vinculados a empresas acordantes.
+
+Artigo 611. A alteração do local e/ou forma de pagamento poderá implicar a transferência do benefício para a APS de vinculação do novo órgão pagador.
+
+Artigo 612. O beneficiário vinculado à empresa acordante poderá solicitar a transferência de seu benefício para qualquer modalidade de pagamento ou localidade, devendo a empresa envolvida ser comunicada imediatamente por meio eletrônico.
+Parágrafo único. Nos pagamentos realizados através de empresa acordante, o valor referente a cada beneficiário vinculado à respectiva empresa recebe a denominação de provisionamento, sendo este direcionado para o OP da mesma e, nessa modalidade, a empresa é responsável pelo repasse dos valores aos beneficiários.

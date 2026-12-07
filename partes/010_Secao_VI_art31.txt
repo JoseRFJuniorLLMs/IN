@@ -1,0 +1,28 @@
+Parte 10. Continuação. Seção VI. Da atualização do CNIS.
+
+Artigo 31. Aplicam-se as orientações dispostas no art. 560 aos documentos produzidos em meio eletrônico e apresentados ao INSS para fins de atualização do CNIS.
+Parágrafo 1º Embora o documento eletrônico assinado por meio de certificado digital proveniente da Infraestrutura de Chaves Públicas Brasileira - ICP-Brasil, tenha garantia de autenticidade e integridade, com ou sem o carimbo do tempo, este se faz necessário para a verificação da sua contemporaneidade e, por consequência, para a comprovação de vínculo, atividade, remuneração ou contribuição.
+Parágrafo 2º O documento eletrônico que tenha sido assinado por certificação no padrão ICP-Brasil, sem carimbo do tempo, ou por certificação não disponibilizada pela ICP-Brasil, deve ser complementado por outra prova material contemporânea prevista nesta Instrução Normativa, para fins de comprovação de vínculo, atividade, remuneração ou contribuição.
+Parágrafo 3º Para fins de comprovação de vínculo, atividade, remuneração e contribuição, o documento impresso ou gerado em formato de arquivo a partir de um conteúdo digital de documento eletrônico não poderá ser utilizado como elemento de prova perante o INSS, por não ser possível atestar a sua autenticidade, integridade e contemporaneidade, exceto na situação disposta no parágrafo 4º.
+Parágrafo 4º Nas situações em que for apresentado documento impresso ou arquivo proveniente de conteúdo em meio digital, os dados nele contidos somente poderão ser utilizados como elemento de prova perante o INSS se o documento ou arquivo permitir a verificação da autenticidade e do conteúdo mediante informação do endereço eletrônico e do código ou chave de autenticação, o que não afasta a necessidade de avaliação da contemporaneidade, conforme o caso.
+
+Seção VII. Da Pessoa Física.
+
+Artigo 32. Para atualização da inscrição no CNIS é necessária a identificação da pessoa física por meio de documento legal de identificação com foto que permita o seu reconhecimento, podendo ser um dos seguintes documentos:
+I - Cédula de Identidade ou Registro Geral - RG;
+II - Carteira Nacional de Habilitação - CNH;
+III - Carteira de Trabalho e Previdência Social - CTPS em meio físico;
+IV - carteira expedida por órgão ou entidade de classe;
+V - passaporte;
+VI - Documento Nacional de Identificação - DNI; ou
+VII - outro documento legal com foto dotado de fé pública que permita a identificação da pessoa física.
+Parágrafo 1º O documento previsto no inciso III somente será aceito pelo INSS como documento de identificação se tiver sido emitido até a data da instituição da Carteira de Trabalho Digital, conforme art. 40.
+Parágrafo 2º Para alteração, inclusão ou exclusão dos dados da inscrição devem ser apresentados os seguintes documentos, conforme o caso:
+I - dados pessoais:
+a) CPF;
+b) documento legal de identificação com foto, que permita o reconhecimento da pessoa;
+c) outros documentos que contenham a informação a ser atualizada, tais como Certidão Civil de Nascimento/Casamento/ Óbito, Título de Eleitor e Carteira de Trabalho;
+II - titularidade da inscrição e data de cadastramento quando inexistente na base do CNIS: o comprovante de inscrição do NIT/PIS/PASEP/NIS; e
+III - dados de endereço: por ato declaratório do segurado.
+
+Seção VIII. Da empresa, do equiparado à empresa e do empregador doméstico.

@@ -1,0 +1,21 @@
+Parte 7. Continuação. Seção III. Da inscrição.
+
+Artigo 9º O cadastro dos segurados especiais no CNIS será mantido e atualizado de acordo com os termos definidos no art. 19-D do Decreto nº 3.048, de 6 de maio de 1999.
+Parágrafo 1º O INSS utilizará as informações constantes do cadastro de que trata o caput para fins de comprovação do exercício da atividade e da condição de segurado especial e do respectivo grupo familiar.
+Parágrafo 2º As informações obtidas e acolhidas pelo INSS diretamente de bancos de dados disponibilizados por órgãos e entidades públicas serão utilizadas para validar ou invalidar informação para o cadastramento do segurado especial, bem como, quando for o caso, para deixar de reconhecer essa condição.
+
+Seção IV. Da validade dos dados do CNIS.
+
+Artigo 10. A partir de 31 de dezembro de 2008, data da publicação do Decreto nº 6.722, os dados constantes do CNIS relativos a atividade, vínculos, remunerações e contribuições valem, a qualquer tempo, como prova de filiação à Previdência Social, tempo de contribuição e salários de contribuição.
+
+Artigo 11. O INSS poderá solicitar ao filiado a apresentação de documentos comprobatórios, quando não constarem no CNIS informações relativas a dados cadastrais da pessoa física, atividade, vínculos, remunerações e contribuições ou quando houver dúvida sobre a regularidade ou a procedência dessas informações, motivada por divergência, extemporaneidade ou insuficiência de dados, inclusive referentes ao empregador, ao filiado, à natureza da atividade ou ao vínculo.
+Parágrafo único. Somente serão solicitados ao filiado documentos expedidos por órgãos públicos ou certidões quando não for possível a sua obtenção diretamente do órgão ou da entidade responsável pela base de dados oficial.
+
+Artigo 12. O filiado poderá solicitar, a qualquer momento, a inclusão, alteração, ratificação ou exclusão das informações divergentes, extemporâneas ou insuficientes do CNIS, prestando as informações referentes à atualização desejada e apresentando documentos comprobatórios, conforme critérios estabelecidos nesta Instrução Normativa, observadas as formas de filiação, independentemente de requerimento de benefício.
+Parágrafo 1º Quando não houver, no requerimento eletrônico no Meu INSS (https://meu.inss.gov.br), campos adicionais para registro de todas as informações necessárias para a atualização desejada no CNIS, o segurado ou seu representante legal deverá anexar ao requerimento a solicitação contendo tais informações, podendo para esse fim utilizar o respectivo formulário correspondente à atualização desejada ("Requerimento de Atualização do CNIS - RAC", constante no Anexo I), dispensado nas situações de atualização que não demandem a sua manifestação escrita, vinculadas ao requerimento de benefícios.
+Parágrafo 2º A exclusão de informações de atividade, vínculos e remunerações incorretas no CNIS deverá ser efetivada mediante declaração expressa do filiado, podendo utilizar um dos seguintes modelos simplificados de Requerimentos de Atualização do CNIS - RAC:
+I - Anexo I-B - 2.2 - Acerto de Vínculos e Remunerações Empregado e Empregado Doméstico;
+II - Anexo I-C - 2.3 - Acerto de remunerações - Trabalhador Avulso;
+III - Anexo I-D - 2.4 - Acerto de Remunerações - CI Prestador de Serviço; e
+IV - Anexo I-E - 2.5 - Reconhecimento de Filiação e Atualização de Atividade, após pesquisas realizadas pelo INSS nos sistemas corporativos.
+Parágrafo 3º Quando constar no requerimento eletrônico as informações necessárias para análise e tomada de decisão pelo INSS, não será exigida do segurado a solicitação/declaração/RAC previstos nos parágrafos 1º e 2º, conforme o caso.

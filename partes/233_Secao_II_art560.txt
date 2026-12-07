@@ -1,0 +1,19 @@
+Parte 233. Continuação. Seção II. Dos documentos em meio eletrônico.
+
+Artigo 560. O documento produzido em meio eletrônico, apresentado ao INSS em seu formato original, mediante utilização de sistema informatizado definido e disponibilizado por este Instituto, somente será considerado como autenticado quando assinado por meio de certificado digital proveniente da ICP-Brasil, que lhe garanta autenticidade e integridade, conforme parágrafo 1º do art. 10 da Medida Provisória nº 2.200-2, de 24 de agosto de 2001, e com carimbo do tempo, que possibilitará a conferência da sua contemporaneidade.
+Parágrafo 1º Para fins de prova perante o INSS, o documento eletrônico mencionado no caput é aquele exclusivamente digital, contendo informação registrada e codificada em dígitos binários, sendo emitido e armazenado eletronicamente, que enquanto em suporte digital permite a rastreabilidade, sendo possível identificar quem o assinou e quando foi assinado, e se o conteúdo foi ou não adulterado.
+Parágrafo 2º O carimbo de tempo oferece a informação de data e hora em que o documento foi submetido à entidade emissora do carimbo, e não a data e hora da criação desse documento.
+Parágrafo 3º O documento impresso ou gerado em formato de arquivo a partir de um conteúdo digital de documento eletrônico, não poderá ser utilizado como elemento de prova perante o INSS, por não ser possível atestar a sua autenticidade e integridade, observado o parágrafo 4º.
+Parágrafo 4º Nas situações em que for apresentado documento impresso ou arquivo proveniente de conteúdo em meio digital, os dados nele contidos somente poderão ser utilizados como elemento de prova perante o INSS se o documento ou arquivo permitir a verificação da autenticidade e do conteúdo mediante informação do endereço eletrônico e do código ou chave de autenticação, o que não afasta a necessidade de avaliação da contemporaneidade, conforme o caso.
+
+Seção III. Dos documentos microfilmados.
+
+Artigo 561. Conforme o art. 1º do Decreto nº 1.799, de 30 de janeiro de 1996, a microfilmagem, em todo território nacional, autorizada pela Lei nº 5.433, de 8 de maio de 1968, abrange os documentos oficiais ou públicos, de qualquer espécie e em qualquer suporte, produzidos e recebidos pelos órgãos dos Poderes Executivo, Judiciário e Legislativo, inclusive da Administração indireta da União, dos Estados, do Distrito Federal e dos Municípios, e os documentos particulares ou privados, de pessoas físicas ou jurídicas.
+Parágrafo único. Entende-se por microfilme o resultado do processo de reprodução em filme, de documentos, dados e imagens, por meios fotográficos ou eletrônicos, em diferentes graus de redução.
+
+Artigo 562. Os documentos microfilmados por empresas ou cartórios, ambos registrados por órgão do Ministério da Justiça e Segurança Pública, apresentados em cópia perfeitamente legível e devidamente autenticada, fazem a mesma prova dos originais e deverão ser aceitos pelo INSS, sem a necessidade de diligência junto à empresa para verificar o filme e comprovar sua autenticidade.
+Parágrafo 1º A cópia de documento privado microfilmado deverá estar autenticada, com carimbo aposto em todas as folhas, pelo cartório responsável pelo registro da autenticidade do microfilme e que satisfaça os requisitos especificados no Decreto nº 1.799, de 1996.
+Parágrafo 2º A confirmação do registro das empresas e cartórios poderá ser feita por meio de consulta ao órgão do Ministério da Justiça e Segurança Pública responsável pelo registro.
+Parágrafo 3º O documento não autenticado na forma do parágrafo 1º não poderá ser aceito para a instrução de processos previdenciários, podendo, na impossibilidade de apresentação do documento original, ser confirmado por meio de Pesquisa Externa.
+
+Seção IV. Da autenticidade e do valor probante dos documentos.

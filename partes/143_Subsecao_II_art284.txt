@@ -1,0 +1,17 @@
+Parte 143. Continuação. Subseção II. Do PPP.
+
+Artigo 284. A partir de 1º de janeiro de 2004, conforme estabelecido pela Instrução Normativa INSS/DC nº 99, de 2003, a empresa ou equiparada à empresa deverá preencher o formulário PPP de forma individualizada para seus empregados, trabalhadores avulsos e contribuintes individuais cooperados, que trabalhem expostos a agentes prejudiciais à saúde, ainda que não presentes os requisitos para fins de enquadramento de atividade especial, seja pela eficácia dos equipamentos de proteção, coletivos ou individuais, seja por não se caracterizar a permanência.
+Parágrafo 1º A partir da implantação em meio digital do PPP ou de documento que venha a substituí-lo, esse formulário deverá ser preenchido para todos os segurados empregados, avulsos e cooperados vinculados a cooperativas de trabalho ou de produção, independentemente do ramo de atividade da empresa, da exposição a agentes prejudiciais à saúde.
+Parágrafo 2º A implantação do PPP em meio digital, ou de documento que venha substituí-lo nesse formato, será gradativa e haverá período de adaptação conforme critérios definidos pela Previdência Social.
+Parágrafo 3º A declaração de inexistência de exposição a riscos físicos, químicos e biológicos ou associação desses agentes no PPP poderá ser feita:
+I - para a Microempresa - ME e a Empresa de Pequeno Porte – EPP embasada na declaração eletrônica de ausência de riscos físicos, químicos e biológicos prevista no item 1.8.4 da NR 1, com redação dada pela Redação dada pela Portaria SEPRT nº 6.730, de 9 de março de 2020;
+II – para o Micro Empreendedor Individual – MEI sempre que nas fichas com orientações sobre as medidas de prevenção a serem adotadas de acordo com a atividade econômica de desenvolvida, nos termos do item 1.8.2 da NR 1, com redação dada pela Redação dada pela Portaria SEPRT nº 6.730, de 9 de março de 2020, não existir a indicação de exposição a agentes físicos, químicos ou biológicos; e
+III – Para todas as empresas quando no inventário de riscos do Programa de Gerenciamento de Riscos (PGR) de que trata o item 1.5.7 da NR 1 do Ministério do Trabalho e Previdência for constatada a inexistência de riscos físicos, químicos e biológicos previstos no anexo IV do Regulamento da Previdência Social.
+Parágrafo 4º O PPP deverá ser atualizado sempre que houver alteração que implique mudança das informações contidas nas suas seções.
+Parágrafo 5º A empresa ou equiparada à empresa deve elaborar e manter atualizado o PPP para os segurados referidos no caput, bem como fornecê-lo nas seguintes situações:
+I - por ocasião da rescisão do contrato de trabalho ou da desfiliação da cooperativa, sindicato ou órgão gestor de mão de obra, com fornecimento de uma das vias para o trabalhador, mediante recibo;
+II - sempre que solicitado pelo trabalhador, para fins de requerimento de reconhecimento de períodos laborados em condições especiais;
+III - para fins de análise de benefícios e serviços previdenciários e quando solicitado pelo INSS;
+IV - para simples conferência por parte do trabalhador, quando da revisão do Programa de Gerenciamento de Riscos – PGR; e
+V - quando solicitado pelas autoridades competentes.
+Parágrafo 6º A partir da implantação do PPP em meio digital, as informações disponibilizadas, pela empresa através do eSocial, serão disponibilizadas ao segurado pelo INSS, ficando a empresa ou equiparado responsável pela disponibilização ao trabalhador das informações referentes ao período anterior a tal implantação.

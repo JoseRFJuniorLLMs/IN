@@ -1,0 +1,25 @@
+Parte 220. LIVRO IV. DO PROCESSO ADMINISTRATIVO PREVIDENCIÁRIO. TÍTULO I. DAS DISPOSIÇÕES GERAIS. CAPÍTULO I. DOS INTERESSADOS E SEUS REPRESENTANTES. Seção I. Dos interessados. Subseção I. Dos requerimentos de benefícios e de serviços.
+
+Artigo 524. São considerados interessados legitimados para realizar o requerimento de benefício ou de serviço:
+I - o próprio segurado;
+II - o beneficiário;
+III - o dependente; ou
+IV - a pessoa jurídica para requerer:
+a) benefício de auxílio por incapacidade em favor de segurado que lhe presta serviço; ou
+b) contestação de nexo técnico previdenciário em requerimento de benefício por incapacidade, observado o disposto no parágrafo 2º.
+Parágrafo 1º Os interessados relacionados nos incisos I, II e III do caput devem ser titulares dos direitos e interesses individuais objeto do requerimento.
+Parágrafo 2º O requerimento do serviço indicado na alínea "b" do inciso IV do caput, está vinculado à contestação em benefício de incapacidade dos segurados que lhe prestam ou prestaram serviço.
+Parágrafo 3º Na hipótese do parágrafo 2º, o segurado titular deverá ser relacionado no processo, de forma que lhe seja garantido o direito de defesa e contraditório.
+Parágrafo 4º O requerimento disposto no caput poderá ser realizado por representante devidamente qualificado, na forma do art. 527.
+Parágrafo 5º Na hipótese do inciso IV do caput, o requerimento será realizado por pessoa física que representa a pessoa jurídica, devendo para tanto ocorrer a comprovação da referida representação legal.
+Parágrafo 6º No caso de falecimento do requerente do benefício, os dependentes ou herdeiros poderão manifestar interesse no processamento do requerimento já protocolado, hipótese em que, obrigatoriamente, deverá ser comprovado o óbito do requerente e, se for o caso, anexado o comprovante do agendamento eletrônico, sendo mantida a DER na data do requerimento inicial.
+Parágrafo 7º Os beneficiários da pensão por morte ou herdeiros têm legitimidade para dar início ao processo de revisão do benefício originário de titularidade do instituidor, respeitado o prazo decadencial do benefício originário.
+Parágrafo 8º Após a revisão prevista no parágrafo 7º, a diferença não prescrita de renda devida ao instituidor será paga ao pensionista, na forma de resíduos.
+Parágrafo 9º Nos casos de revisão que implicar em redução de renda, deverão ser adotados os procedimentos previstos no art. 588.
+Parágrafo 10. A legitimidade reconhecida aos beneficiários de que trata o parágrafo 7º se restringe aos pedidos revisionais que tenha como objeto tão somente ajustes no valor da prestação do benefício previdenciário originário, sendo vedada nas hipóteses em que o pedido revisional envolva direito personalíssimo do instituidor.
+Parágrafo 11. Empresas, sindicatos e entidades fechadas de previdência complementar poderão, mediante celebração de acordo de cooperação técnica com o INSS, encarregar-se, relativamente a seus empregados, associados ou beneficiários, de requerer benefícios previdenciários por meio eletrônico, preparando-os e instruindo-os para análise do Instituto.
+
+Artigo 525. A identificação do interessado deverá ser realizada em qualquer atendimento ou requerimento podendo se dar por meio da apresentação de pelo menos um documento com foto dotado de fé pública, que permita a identificação do cidadão.
+Parágrafo único. Nos requerimentos realizados de forma eletrônica, a autenticação por meio de login e senha ou a confirmação dos dados através da Central 135, constitui a assinatura eletrônica do usuário, formalizando o requerimento eletrônico e a manifestação de vontade, sendo dispensada a juntada de outros formulários e a apresentação de documento de identificação, salvo quando necessário realizar a alteração dos dados cadastrais no CNIS.
+
+Subseção II. Da revisão de ofício.

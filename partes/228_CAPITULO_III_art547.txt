@@ -1,0 +1,15 @@
+Parte 228. LIVRO IV. DO PROCESSO ADMINISTRATIVO PREVIDENCIÁRIO. TÍTULO I. DAS DISPOSIÇÕES GERAIS. CAPÍTULO III. DA COMUNICAÇÃO DOS ATOS.
+
+Artigo 547. O servidor ou unidade responsável pela tramitação do processo administrativo deverá notificar os interessados sobre as exigências a cargo destes, bem como sobre as decisões e seus fundamentos, mediante comunicação formal.
+
+Artigo 548. A comunicação deverá ser feita preferencialmente por meio eletrônico ou por meio de correspondência enviada ao endereço informado pelo interessado, e, excepcionalmente, pessoalmente.
+Parágrafo 1º Cabe ao interessado manter seu meio de comunicação eletrônico e endereço atualizados, comunicando ao INSS eventual alteração por meio de requerimento do serviço de atualização de dados cadastrais.
+Parágrafo 2º A base de dados de Pessoa Física do CNIS poderá ser utilizada como fonte na obtenção do endereço para a comunicação postal.
+Parágrafo 3º As notificações que representem intimações para comparecimento deverão ocorrer com antecedência mínima de 3 (três) dias úteis.
+Parágrafo 4º As notificações podem ser efetuadas por ciência no processo, por via postal com aviso de recebimento, ou outro meio que assegure a certeza da ciência do interessado.
+Parágrafo 5º A notificação por via postal considera-se válida a partir da data de recebimento constante do aviso de recebimento.
+Parágrafo 6º São consideradas válidas as notificações realizadas pela rede bancária que comunicam os atos do processo de revisão de autotutela.
+Parágrafo 7º As notificações serão consideradas ineficazes quando feitas sem observância das prescrições legais, mas o comparecimento do interessado ou de seu representante legal supre sua falta ou irregularidade, observado o parágrafo 8º.
+Parágrafo 8º A consulta do interessado ou de seu representante ao processo eletrônico, devidamente identificados, quando do acesso ao seu conteúdo no ambiente de acesso destinado aos usuários do sistema, tornam válidas as notificações efetuadas no processo.
+
+Artigo 549. Quando o requerente optar por acompanhar o processo pelos Canais Remotos ou quando seu endereço eletrônico for informado no ato do requerimento e estiver corretamente cadastrado no Portal de Atendimento, a notificação será presumida após 5 (cinco) dias, contados da data de sua disponibilização.

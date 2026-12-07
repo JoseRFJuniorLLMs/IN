@@ -1,0 +1,25 @@
+Parte 271. LIVRO VI. DAS DISPOSIÇÕES DIVERSAS E FINAIS. TÍTULO I. DAS DISPOSIÇÕES DIVERSAS RELATIVAS AOS BENEFÍCIOS E SERVIÇO. CAPÍTULO III. DO MONITORAMENTO E DAS AÇÕES PREVENTIVAS, DAS AÇÕES CORRETIVAS E DA COBRANÇA ADMINISTRATIVA DE BENEFÍCIOS. Seção I. Do monitoramento e Das ações preventivas.
+
+Artigo 668-A. O INSS manterá programa permanente de monitoramento da concessão, manutenção e pagamento dos benefícios previdenciários do RGPS e dos benefícios assistenciais por ele operacionalizados, a fim de promover ações preventivas e, quando necessário, ações corretivas.
+Parágrafo 1º O programa de que trata o caput abrange o monitoramento de CTC, de seguro defeso, do cadastro dos segurados e beneficiários, de eventos previdenciários, de requerimento de benefícios, ainda que não tenha havido a concessão.
+Parágrafo 2º A atividade de monitoramento consiste no reconhecimento das conformidades, na identificação de desconformidades e vulnerabilidades, e na detecção de ameaças e indícios de irregularidade, com o fim de promover ações preventivas e, quando necessário, ações corretivas.
+
+Artigo 668-B. Consideram-se ações preventivas as intervenções para evitar ocorrências previsíveis e assegurar a conformidade dos benefícios, visando à qualidade dos gastos, à gestão eficiente, à prevenção de prejuízos ao erário e à promoção da transparência, integridade e sustentabilidade dos programas de benefícios.
+Parágrafo 1º As atividades de ações preventivas consistem:
+I - na qualificação de dados cadastrais e da Folha de Pagamento de benefícios;
+II - na detecção precoce de ameaças, evitando a concessão, a manutenção e o pagamento indevido de benefícios; e
+III - na avaliação das desconformidades e indícios de irregularidades, a fim de identificar padrões e vulnerabilidades para o aprimoramento contínuo do monitoramento.
+Parágrafo 2º As ações preventivas serão conduzidas, preferencialmente, por meio da automatização dos processos de trabalho, com o emprego de técnica de ciências de dados e com a implementação de soluções tecnológicas para monitoramento e detecção de irregularidades.
+
+Seção II. Das ações corretivas.
+
+Artigo 668-C. As ações corretivas envolvem a apuração de indícios de irregularidade, a cobrança administrativa de valores indevidos de benefícios e o encaminhamento para responsabilização pelo ato ou fato irregular nas esferas administrativa, disciplinar, civil e penal.
+Parágrafo 1º Poderão responder pelo ato ou fato irregular nas esferas administrativas, disciplinar, civil e penal:
+I - beneficiário: o segurado, o dependente ou o titular do benefício;
+II - agente público: o servidor público efetivo ou todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função no âmbito do INSS; e
+III - terceiro: toda pessoa física não enquadrada como agente público ou beneficiário.
+Parágrafo 2º Nos termos do art. 124-C da Lei nº 8.213, de 1991, o servidor público efetivo responsável pela análise dos benefícios será responsabilizado pessoalmente apenas na hipótese de dolo ou erro grosseiro, apurado por meio de procedimento administrativo disciplinar.
+Parágrafo 3º Não serão responsabilizados pelo ato ou fato irregular, os menores de 16 (dezesseis) anos, considerados absolutamente incapazes de exercer pessoalmente os atos da vida civil, bem como os seguintes relativamente incapazes, nos termos do Código Civil:
+I - curatelados, desde que comprovada a interdição por ordem judicial, exceto na hipótese prevista no art. 1.782 do Código Civil; e
+II - indígenas, nas hipóteses em que a legislação especial determine a impossibilidade de imputação de responsabilidade civil.
+Parágrafo 4º O representante legal da pessoa física civilmente incapaz responderá pessoalmente pelo ato ou fato irregular nas esferas administrativas, civil e penal.

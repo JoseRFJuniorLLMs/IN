@@ -1,0 +1,34 @@
+Parte 99. Continuação. Seção I. Disposições Gerais.
+
+FORMA DE FILIAÇÃO; A PARTIR DE; DATA-LIMITE; INICIO DO CÁLCULO.
+EMPREGADO; Indefinida; Sem Limite; Data da Filiação.
+AVULSO; Indefinida; Sem Limite; Data da Filiação.
+EMPRESÁRIO; Indefinida; 24/07/1991; Data da filiação.
+25/07/1991; 28/11/1999; Data da 1ª contribuição sem atraso.
+DOMÉSTICO; 08/04/1973; 24/07/1991; Data da Filiação.
+25/07/1991; 31/05/2015; Data da 1ª contribuição sem atraso.
+01/06/2015; Sem limite; Data da filiação.
+FACULTATIVO; 25/07/1991; Sem limite; Data da 1ª contribuição sem atraso.
+EQUIPARADO A AUTÔNOMO; 05/09/1960; 09/09/1973; Data da 1ª contribuição.
+10/09/1973; 01/02/1976; Data da inscrição.
+02/02/1976; 23/01/1979; Data da 1ª contribuição sem atraso.
+24/01/1979; 23/01/1984; Data da inscrição.
+24/01/1984; 28/11/1999; Data da 1ª contribuição sem atraso.
+EMPREGADOR RURAL; 01/01/1976; 24/07/1991; Data da 1ª contribuição sem atraso.
+CONTRIBUINTE EM DOBRO; 01/09/1960; 24/07/1991; Data da filiação.
+SEGURADO ESPECIAL QUE NÃO OPTOU CONTRIBUIR FACULTATIVAMENTE (ART. 200, parágrafo 2º, DO RPS); Indefinida; Sem limite; Data da filiação.
+SEGURADO ESPECIAL QUE OPTOU CONTRIBUIR FACULTATIVAMENTE (ART. 200, parágrafo 2º, DO RPS); 11/1991; Sem limite; Data da 1ª contribuição sem atraso.
+AUTÔNOMO; 05/09/1960; 09/09/1973; Data do 1º pagamento.
+10/09/1973; 01/02/1976; Data da inscrição.
+02/02/1976; 23/01/1979; Data da 1ª contribuição sem atraso.
+24/01/1979; 23/01/1984; Data da inscrição.
+24/01/1984; 28/11/1999; Data da 1ª contribuição sem atraso.
+CONTRIBUINTE INDIVIDUAL; 29/11/1999; Sem limite; Data da 1ª contribuição sem atraso.
+CONTRIBUINTE INDIVIDUAL (PRESTADOR DE SERVIÇOS); 01/04/2003; Sem limite; Data da filiação.
+
+Parágrafo 1º Para os períodos de filiação comprovada como empregado doméstico sem a comprovação do recolhimento ou sem a comprovação da primeira contribuição sem atraso, será reconhecido o direito, independentemente da categoria do segurado na data do requerimento, observado, quanto ao cálculo, o disposto no inciso I do parágrafo 2º do art. 223.
+Parágrafo 2º As contribuições previdenciárias vertidas pelos contribuintes individuais, contribuintes em dobro, facultativos, equiparados a autônomos, empresários e empregados domésticos, relativas ao período de abril de 1973 a fevereiro de 1994, cujas datas de pagamento não constam no CNIS, devem ser consideradas como recolhidas sem atraso.
+Parágrafo 3º Para os optantes pelo recolhimento trimestral, o período de carência é contado a partir do mês da inscrição do segurado, desde que efetuado o recolhimento da primeira contribuição trimestral dentro do prazo regulamentar, observado o trimestre civil, sendo que a inscrição no segundo ou terceiro mês deste não prejudica a opção pelo recolhimento trimestral.
+
+Artigo 191. O período de carência para o contribuinte individual, inclusive o Microempreendedor Individual de que tratam os artigos 18-A e 18-C da Lei Complementar nº 123 de 2006, para o facultativo, e para o segurado especial que esteja contribuindo facultativamente, inicia-se a partir do efetivo recolhimento da primeira contribuição em dia, não sendo consideradas para esse fim as contribuições recolhidas com atraso referentes a competências anteriores, ainda que o pagamento tenha ocorrido dentro do período de manutenção da qualidade de segurado decorrente de outra atividade.
+Parágrafo único. O disposto no caput não se aplica ao contribuinte individual prestador de serviço a partir de 1º de abril de 2003, por força da MP nº 83 de 2002, convertida na Lei nº 10.666 de 2003, em relação às contribuições dele descontadas pela empresa.

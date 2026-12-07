@@ -1,0 +1,12 @@
+Parte 33. Continuação. Subseção Única. Das providências e da comprovação relativas a vínculo e remuneração do empregado doméstico.
+
+Artigo 77. Observado o disposto nas Seções IV e X deste Capítulo, para fins de inclusão, alteração ou tratamento de extemporaneidade, no CNIS, do vínculo de empregado doméstico, com admissão anterior a 1º de outubro de 2015 e que permaneceu ativo a partir desta data, podendo estar encerrado ou não antes da data da instituição da Carteira de Trabalho Digital, a comprovação junto ao INSS far-se-á da seguinte forma:
+I - para o período do vínculo até 30 de setembro de 2015, por um dos documentos em meio físico, contemporâneos, previstos no art. 76;
+II - para o período do vínculo de 1º de outubro de 2015 até o dia anterior à data da instituição da Carteira de Trabalho Digital, nos moldes previstos no art. 75; e
+III - para o período do vínculo da data da instituição da Carteira de Trabalho Digital em diante, deverá ser aplicado, no que couber, o contido no art. 74.
+Parágrafo único. O INSS reconhecerá somente os períodos de exercício de atividade efetivamente comprovados na forma dos incisos do caput, para fins de atualização do CNIS.
+
+Artigo 78. A partir de 1º de outubro de 2015, caso o empregador venha a óbito, o vínculo do empregado doméstico será encerrado na data da ocorrência desse fato pelo espólio, que deverá providenciar no eSocial o respectivo registro de encerramento do vínculo.
+Parágrafo 1º Na hipótese de continuidade do vínculo, em que outro membro familiar assuma a responsabilidade após o óbito do empregador original, deve ser providenciado no eSocial, pelo empregador doméstico substituto, o envio de eventos previstos em leiaute publicado no sítio eletrônico do eSocial, para fins da correta disponibilização dos dados no CNIS e na Carteira de Trabalho Digital.
+Parágrafo 2º A anotação registrada em CTPS em meio físico relativa à transferência de titularidade do empregador doméstico por motivo de óbito do empregador anterior, ocorrido até o dia anterior à data da instituição da Carteira de Trabalho Digital, será confrontada pelo INSS com as informações constantes do Sistema de Informações de Registro Civil - SIRC, para fins de comprovação do óbito e da substituição do empregador.
+Parágrafo 3º Na situação prevista no parágrafo 2º, caso não sejam localizados no SIRC os dados de óbito do empregador doméstico anterior, a atualização do CNIS somente será realizada após a informação do óbito ser disponibilizada ao INSS.

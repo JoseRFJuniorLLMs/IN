@@ -1,0 +1,21 @@
+Parte 148. Continuação. Subseção V. Do Agente prejudicial à saúde Temperaturas Anormais.
+
+Artigo 293. A exposição ocupacional ao calor dará ensejo à caracterização de atividade especial quando:
+I - em ambientes com fonte artificial de calor:
+a) até 5 de março de 1997, véspera da publicação do Decreto nº 2.172, de 1997, cumprida alternativamente as condições abaixo, aplicando-se o enquadramento mais favorável ao segurado, quando:
+1. estiver acima de 28°C (vinte e oito) graus Celsius, conforme previsto no quadro Anexo ao Decreto nº 53.831, de 1964, não sendo exigida a medição em Índice de Bulbo Úmido Termômetro de Globo – IBUTG; ou
+2. nas atividades previstas no Anexo II do Decreto nº 83.080, de 1979;
+b) de 6 de março de 1997, data da publicação do Decreto nº 2.172, de 1997, até 18 de novembro de 2003, véspera da publicação do Decreto nº 4.882, de 2003, estiver em conformidade com o Anexo 3 da NR-15 do MTE, Quadros 1, 2 e 3, atentando para as taxas de metabolismo por tipo de atividade e os limites de tolerância com descanso no próprio local de trabalho ou em ambiente mais ameno; e
+c) de 1º de janeiro de 2004 a 10 de dezembro de 2019, véspera da publicação da Portaria SEPT/ME nº 1.359, para o agente físico calor, forem ultrapassados os limites de tolerância definidos no Anexo 3 da NR-15 do MTE anteriores à edição da Portaria SEPT/ME nº 1.359, de 9 de dezembro de 2019, com avaliação segundo as metodologias e os procedimentos adotados pelas NHO-06 da Fundacentro, sendo facultado à empresa a sua utilização a partir de 19 de novembro de 2003, data da publicação do Decreto nº 4.882, de 2003;
+II - em ambientes fechados ou ambientes com fonte artificial de calor, a partir de 11 de dezembro de 2019, data da publicação da Portaria SEPT/ME nº 1.359, quando forem ultrapassados os limites de tolerância definidos no Anexo 3 da NR-15 do MTE com a redação dada pela Portaria ME nº 1.359, de 11 de outubro de 2019, com avaliação segundo as metodologias e os procedimentos adotados pelas NHO-06 da Fundacentro.
+Parágrafo único. Considerando o disposto no item 2 da parte que trata dos Limites de Tolerância para Exposição ao Calor, em Regime de Trabalho Intermitente com Períodos de Descanso no Próprio Local de Prestação de Serviço, do Anexo 3 da NR-15 do MTP e no art. 253 da CLT, os períodos de descanso são considerados tempo de serviço para todos os efeitos legais.
+
+Subseção VI. Do Agente prejudicial à saúde Radiação Ionizante.
+
+Artigo 294. A exposição ocupacional a radiações ionizantes dará ensejo à caracterização de período especial quando:
+I - até 5 de março de 1997, véspera da publicação do Decreto nº 2.172, de 1997, de forma qualitativa em conformidade com o código 1.0.0 do Quadro Anexo ao Decreto nº 53.831, de 1964, ou Código 1.0.0 do Anexo I do Decreto nº 83.080, de 1979, por presunção de exposição; e
+II - a partir de 6 de março de 1997, quando forem ultrapassados os limites de tolerância estabelecidos no Anexo 5 da NR-15 do MTE.
+
+Artigo 295. Quando se tratar de exposição ao raio-X em serviços de radiologia, deverão ser obedecidos a metodologia e os procedimentos de avaliação constantes na NHO-05 da FUNDACENTRO. Para os demais casos, aqueles constantes na Resolução CNENNE-3.01.
+
+Subseção VII. Do Agente prejudicial à saúde Vibração/Trepidação.

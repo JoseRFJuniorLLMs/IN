@@ -1,0 +1,27 @@
+Parte 200. Continuação. Seção VI. Do Pecúlio.
+
+Artigo 455. O direito ao recebimento do valor do pecúlio prescreverá em 5 (cinco) anos, a contar da data em que deveria ter sido pago, nas seguintes condições:
+I - para os segurados, a contar da data do afastamento definitivo da atividade que exerciam em 15 de abril de 1994; ou
+II - para os dependentes e sucessores, a contar da DAT ou da data do óbito, conforme o caso.
+Parágrafo único. Não prescreve o direito ao recebimento do pecúlio para os absolutamente incapazes, na forma do Código Civil.
+
+Artigo 456. Na análise do requerimento de pecúlio, as informações constantes no CNIS são prova plena, e, subsidiariamente, deverão ser observadas as seguintes diretrizes:
+I - a condição de aposentado será confirmada nos bancos de dados do INSS;
+II - o afastamento da atividade do segurado será verificada:
+a) pela anotação da saída feita pelo empregador na CP, na CTPS ou em documento equivalente, no caso de empregado, inclusive o doméstico;
+b) pela baixa da inscrição no INSS ou qualquer documento que comprove a cessação da atividade, tais como alteração do contrato social, extinção da empresa, carta de demissão do cargo, ou ata de assembleia, conforme o caso, quando tratar-se de contribuinte individual; e
+c) por declaração firmada pelo respectivo sindicato de classe ou pelo OGMO, no caso de trabalhador avulso;
+III - as contribuições serão verificadas por:
+a) Relação dos Salários de Contribuição – RSC ou pelos impressos elaborados por meio de sistema informatizado, desde que constem todas as informações necessárias, preenchidas e assinadas pela empresa, nos casos de segurado empregado e de trabalhador avulso; e
+b) Carnês de contribuição ou Guias de Recolhimento, quando tratar-se de segurado contribuinte individual e do empregado doméstico.
+Parágrafo 1º Para efeito do disposto no inciso III, os salários de contribuição deverão ser informados em valores históricos da moeda, conforme a “Tabela de Referência Monetária para Fins de Pecúlio”, constante no Anexo XX.
+Parágrafo 2º No caso de divergência dos valores entre a RSC e o CNIS, o pecúlio será concedido considerando o valor contido na RSC.
+Parágrafo 3º Deverá ser providenciada a confirmação dos dados junto à empresa ou outras fontes através de Pesquisa Externa, quando as informações contidas na RSC não constarem no CNIS.
+
+Artigo 457. Havendo período de contribuinte individual, o pecúlio somente será liberado mediante a comprovação dos respectivos recolhimentos.
+Parágrafo 1º O benefício será processado com as competências comprovadamente recolhidas, observado que, na existência de período em débito não decadente deverá, obrigatoriamente, ser apurado o valor correspondente ao custeio da Seguridade Social, conforme o disposto no parágrafo 3º do art. 11 da Lei nº 8.213, de 1991.
+Parágrafo 2º Quando da emissão do pagamento do pecúlio, deverá ser procedida a compensação entre o valor devido ao segurado e o valor do débito apurado na forma do parágrafo 1º.
+
+Artigo 458. As contribuições decorrentes de empregos ou de atividades vinculadas ao RGPS, exercidas até 15 de abril de 1994, véspera da publicação da Lei nº 8.870, de 1994, na condição de aposentado, não produzirão outro efeito que não seja o pecúlio.
+
+Artigo 459. O servidor público federal abrangido pelo Regime Jurídico Único – RJU, instituído pela Lei nº 8.112, de 1990, aposentado pelo RGPS em função de outra atividade em data anterior a 1º de janeiro de 1991 não terá direito ao pecúlio, se o período de atividade prestado na condição de celetista foi transformado, automaticamente, em período prestado ao serviço público.

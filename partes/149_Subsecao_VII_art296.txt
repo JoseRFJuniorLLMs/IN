@@ -1,0 +1,24 @@
+Parte 149. Continuação. Subseção VII. Do Agente prejudicial à saúde Vibração/Trepidação.
+
+Artigo 296. A exposição ocupacional a vibrações, localizadas ou no corpo inteiro, dará ensejo à caracterização de período especial quando:
+I - até 5 de março de 1997, véspera da publicação do Decreto nº 2.172, de 1997, poderá ser qualitativa, nas atividades descritas com o código 1.1.4 no Anexo I do Decreto nº 83.080, de 1979, ou quantitativa, quando a vibração for medida em golpes por minuto (limite de tolerância de 120/min), de acordo com o código 1.1.5 do Quadro Anexo do Decreto nº 53.831, de 1964;
+II - a partir de 6 de março de 1997, quando forem ultrapassados os limites de tolerância definidos pela Organização Internacional para Normalização – ISO-, em suas Normas ISO nº 2.631 e ISO/DIS nº 5.349, respeitando-se as metodologias e os procedimentos de avaliação que elas autorizam; e
+III - a partir de 13 de agosto de 2014, quando forem ultrapassados os limites de tolerância definidos no Anexo 8 da NR-15 do MTE, com avaliação segundo as metodologias e os procedimentos adotados pelas NHO-09 e NHO-10 da FUNDACENTRO, sendo facultado à empresa a sua utilização a partir de 10 de setembro de 2012, data da publicação das referidas normas.
+
+Subseção VIII. Do Agente prejudicial à saúde Químico.
+
+Artigo 297. Para caracterização da atividade especial por exposição ocupacional a agentes químicos e a poeiras minerais constantes do Anexo IV do RPS, a análise deverá ser realizada:
+I - até 5 de março de 1997, véspera da publicação do Decreto nº 2.172, de 1997, de forma qualitativa em conformidade com o código 1.0.0 do Quadro Anexo ao Decreto nº 53.831, de 1964 ou Código 1.0.0 do Anexo I do Decreto nº 83.080, de 1979, por presunção de exposição;
+II - a partir de 6 de março de 1997, em conformidade com o Anexo IV do RBPS, aprovado pelo Decreto nº 2.172, de 1997, ou do RPS, aprovado pelo Decreto nº 3.048, de 1999, dependendo do período, devendo ser avaliados conformes os Anexos 11, 12, 13 e 13-A da NR15 do MTE; e
+III - a partir de 1º de janeiro de 2004 segundo as metodologias e os procedimentos adotados pelas NHO-02, NHO-03, NHO-04 e NHO-07 da FUNDACENTRO, sendo facultado à empresa a sua utilização a partir de 19 de novembro de 2003, data da publicação do Decreto nº 4.882, de 2003.
+
+Subseção IX. Do Agente prejudicial à saúde Cancerígeno.
+
+Artigo 298. Para caracterização da atividade especial por exposição aos agentes prejudiciais à saúde reconhecidamente cancerígenos em humanos, listados na Portaria Interministerial nº 9, de 7 de outubro de 2014, deverá ser observado o seguinte:
+I - serão considerados agentes reconhecidamente cancerígenos os constantes do Grupo 1 da lista da LINACH que possuam o Chemical Abstracts Service – CAS e que constem no Anexo IV do RPS;
+II - a avaliação da exposição aos agentes prejudiciais à saúde reconhecidamente cancerígenos será apurada na forma qualitativa, conforme parágrafo 2º e 3° do art. 68 do RPS; e
+III - a avaliação da exposição aos agentes prejudiciais à saúde reconhecidamente cancerígenos deverá considerar a possibilidade de eliminação da nocividade e descaracterização da efetiva exposição, pela adoção de medidas de controle previstas na legislação trabalhista, conforme parágrafo 4º do art. 68 do RPS.
+Parágrafo 1º O disposto nos incisos I e II deverá ser aplicado para períodos laborados a partir de 8 de outubro de 2014, data da publicação da Portaria Interministerial nº 9.
+Parágrafo 2º O disposto no inciso III se aplica para períodos laborados a partir de 1º de julho de 2020, data da publicação do Decreto nº 10.410, de 30 de junho de 2020.
+
+Subseção X. Do Agente prejudicial à saúde Infectocontagioso.

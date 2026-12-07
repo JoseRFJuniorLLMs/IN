@@ -1,0 +1,28 @@
+Parte 226. Continuação. Subseção II. Do instrumento.
+
+Artigo 542. Nos instrumentos de mandato público ou particular deverão constar os seguintes dados do outorgante e do outorgado:
+I - identificação e qualificação;
+II - endereço completo;
+III - objetivo da outorga;
+IV - designação e a extensão dos poderes;
+V - data e indicação da localidade de sua emissão;
+VI - informação de viagem ao exterior, quando for o caso; e
+VII - indicação do período de ausência, quando inferior a 12 (doze) meses, que servirá como prazo de validade da procuração.
+Parágrafo 1º A procuração outorgada no exterior, para produzir efeito junto ao INSS, deverá ser legalizada na Repartição Consular Brasileira no país onde o documento foi emitido, salvo a França, caso em que será dispensada a legalização ou qualquer formalidade análoga, conforme o disposto no art. 23 do Decreto nº 3.598, de 2000.
+Parágrafo 2º A procuração emitida em idioma estrangeiro, particular ou pública, será acompanhada da respectiva tradução por tradutor público juramentado.
+Parágrafo 3º Salvo previsão legal expressa, o reconhecimento de firma somente poderá ser exigido quando houver dúvida fundamentada sobre a autenticidade do instrumento.
+
+Artigo 543. A procuração deverá ser anexada ao requerimento eletrônico, acompanhada de cópia do documento de identificação do procurador.
+Parágrafo único. Será exigida a apresentação do documento de identificação do outorgante quando:
+I - a procuração for particular; ou
+II - houver divergência de dados cadastrais entre o CNIS e a procuração.
+
+Subseção III. Da cessação do mandato.
+
+Artigo 544. Cessa o mandato:
+I - pela revogação ou renúncia;
+II - pela morte ou interdição de uma das partes;
+III - pela mudança de estado que inabilite o mandante a conferir os poderes, ou o mandatário para os exercer;
+IV - pelo término do prazo de validade ou conclusão do feito para o qual fora designado o procurador; ou
+V - pela emissão de nova procuração com os mesmos poderes.
+Parágrafo único. Presume-se válida a procuração perante o INSS enquanto não houver ciência a respeito das ocorrências previstas neste artigo, independentemente da data de emissão.

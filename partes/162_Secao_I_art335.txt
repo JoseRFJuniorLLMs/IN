@@ -1,0 +1,19 @@
+Parte 162. LIVRO II. DOS BENEFÍCIOS E SERVIÇOS. TÍTULO III. DOS BENEFÍCIOS NÃO PROGRAMÁVEIS. CAPÍTULO III. AUXÍLIO POR INCAPACIDADE TEMPORÁRIA. Seção I. Das Disposições Gerais.
+
+Artigo 335. O auxílio por incapacidade temporária é o benefício devido ao segurado que ficar incapacitado temporariamente para o seu trabalho ou para a sua atividade habitual por mais de 15 (quinze) dias consecutivos, de acordo com a avaliação do Perito Médico Federal, depois de cumprida a carência, quando for o caso.
+Parágrafo 1º Não será devido o auxílio por incapacidade temporária ao segurado que se filiar ao RGPS com doença ou lesão invocada como causa para a concessão do benefício, exceto quando a incapacidade sobrevier por motivo de progressão ou agravamento dessa doença ou lesão.
+Parágrafo 2º A análise do auxílio por incapacidade temporária deverá observar a data do início da incapacidade, para fins de atendimento dos requisitos de acesso ao benefício.
+Parágrafo 3º A renda mensal inicial do auxílio por incapacidade temporária será calculada na forma do inciso I do art. 233.
+Parágrafo 4º Para fazer jus ao beneficio de auxílio por incapacidade temporária é obrigatório, ao segurado de todas as categorias, que a incapacidade para o seu trabalho ou para sua atividade habitual seja superior a 15 (quinze) dias.
+
+Artigo 336. A DIB será fixada:
+I - para o segurado empregado, exceto doméstico:
+a) no 16º (décimo sexto) dia do afastamento da atividade, quando requerido até o 30º (trigésimo) dia da DAT, observado que, caso a DII seja posterior ao 16º dia do afastamento, deverá ser na DII; ou
+b) na DER, quando o benefício for requerido após 30 dias da DAT, observado que, caso a DII seja posterior à DER, deverá ser na DII;
+II - para os demais segurados:
+a) na DII, quando o benefício for requerido até 30 dias da DAT ou da cessação das contribuições; ou
+b) na DER, quando o benefício for requerido após 30 dias da DAT ou da cessação das contribuições, observado que, caso a DII seja posterior à DER, deverá ser na DII.
+Parágrafo 1º Em se tratando de acidente, quando o acidentado empregado, excetuado o doméstico, não se afastar do trabalho no dia do acidente, os 15 (quinze) dias de responsabilidade da empresa serão contados a partir da data que ocorrer o afastamento.
+Parágrafo 2º No caso da DII do segurado ser fixada quando este estiver em gozo de férias ou licença-prêmio ou qualquer outro tipo de licença remunerada, o prazo de 15 (quinze) dias de responsabilidade da empresa será contado a partir do dia seguinte ao término das férias ou da licença.
+Parágrafo 3º Na hipótese da alínea "a" do inciso I, se o segurado empregado, por motivo de incapacidade, afastar-se do trabalho durante o período de 15 (quinze) dias, retornar à atividade no 16º (décimo sexto) dia, e voltar a se afastar no prazo de 60 (sessenta) dias contado da data do seu retorno, em decorrência do mesmo motivo que gerou a incapacidade, este fará jus ao auxílio por incapacidade temporária a partir da data do novo afastamento.
+Parágrafo 4º Na hipótese do parágrafo 3º, se o retorno à atividade tiver ocorrido antes de 15 (quinze) dias do afastamento, o segurado fará jus ao auxílio por incapacidade temporária a partir do dia seguinte ao que completar os 15 (quinze) dias de afastamento, somados os períodos de afastamento intercalados.

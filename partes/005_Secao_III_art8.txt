@@ -1,0 +1,22 @@
+Parte 5. Continuação. Seção III. Da inscrição.
+
+Artigo 8º Considera-se inscrição, para os efeitos na Previdência Social, o ato pelo qual a pessoa física é cadastrada no RGPS mediante comprovação dos dados pessoais, da seguinte forma, observada a Seção IV deste Capítulo:
+I - empregado: pelo empregador, por meio da formalização do contrato de trabalho e, a partir da obrigatoriedade do uso do Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas - eSocial, instituído pelo Decreto nº 8.873, de 11 de dezembro de 2014, ou de sistema que venha a substituí-lo, por meio de registro contratual eletrônico nesse sistema;
+II - trabalhador avulso: pelo cadastramento e registro no Órgão Gestor de Mão de Obra - OGMO, no caso dos portuários, ou no sindicato, em se tratando de não portuário, e a partir da obrigatoriedade do uso do eSocial, ou de sistema que venha a substituí-lo, por meio de cadastramento e registro eletrônico nesse Sistema;
+III - empregado doméstico: pelo empregador, por meio de registro contratual eletrônico no eSocial, observados os parágrafos 1º, 7º e 8º e o art. 39;
+IV - contribuinte individual:
+a) por ato próprio, mediante cadastramento de informações para identificação e reconhecimento da atividade, sendo que o INSS poderá solicitar a comprovação desta condição, a se realizar por meio da apresentação de documento que caracterize o exercício de atividade;
+b) pela cooperativa de trabalho ou pessoa jurídica a quem preste serviço, no caso de cooperados ou contratados, respectivamente, se ainda não inscrito no RGPS; e
+c) pelo Microempreendedor individual - MEI, por meio do sítio eletrônico do Portal do Empreendedor;
+V - segurado especial: preferencialmente, pelo titular do grupo familiar, que detiver uma das condições descritas no art. 109, sendo que o INSS poderá solicitar a comprovação desta condição, por meio da apresentação de documento que caracterize o exercício da atividade declarada, observadas as disposições contidas no art. 9º; e
+VI - facultativo: por ato próprio, mediante cadastramento de informações para sua identificação, desde que não exerça atividade que o enquadre na categoria de segurado obrigatório.
+Parágrafo 1º Para o empregado doméstico, contribuinte individual, segurado especial e facultativo, a inscrição será realizada no Cadastro Nacional de Informações Sociais - CNIS, sendo-lhe atribuído Número de Identificação do Trabalhador - NIT, que será único, pessoal e intransferível, conforme art. 18 do Regulamento da Previdência Social - RPS, aprovado pelo Decreto nº 3.048, de 6 de maio de 1999.
+Parágrafo 2º Além das informações pessoais, a inscrição do segurado especial deverá conter:
+I - a forma do exercício da atividade, se individual ou em regime de economia familiar, neste caso com vinculação ao seu respectivo grupo familiar;
+II - a sua condição no grupo familiar, se titular ou componente;
+III - o grupo e o tipo de atividade do titular de acordo com tabela do Código Brasileiro de Ocupações - CBO;
+IV - a forma de ocupação do titular vinculando-o à propriedade, ao local ou à embarcação em que trabalhe;
+V - a identificação da propriedade, local ou embarcação em que desenvolve a atividade;
+VI - o local ou município onde reside, de forma a identificar se é mesmo município ou município contíguo, ou aglomerado rural; e
+VII - a identificação e inscrição da pessoa responsável pelo grupo familiar, quando for o caso.
+Parágrafo 3º O segurado especial integrante de grupo familiar que não seja proprietário do imóvel rural ou embarcação em que desenvolve sua atividade deve informar, no ato da inscrição e na autodeclaração, conforme o caso, o nome e o número no Cadastro de Pessoas Físicas - CPF do parceiro ou meeiro outorgante, arrendador, comodante ou assemelhado.

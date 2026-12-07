@@ -1,0 +1,24 @@
+Parte 281. Continuação. Seção III. Da cobrança administrativa de benefícios.
+
+Parágrafo 9º Nos casos em que há mais de um responsável pelo crédito devido ao INSS, a PGF deverá ser informada sobre eventual quitação ou pagamento realizado por um dos devedores, com intuito de evitar a duplicidade do ressarcimento.
+Parágrafo 10. A gestão do crédito enviado à PGF não será restituída ao INSS em razão de decisão judicial que determine exclusivamente a suspensão ou a exclusão do registro contábil ou da inscrição no Cadin, cabendo somente a comunicação para fins de cumprimento da decisão judicial.
+Parágrafo 11. Não será remetido à PGF o crédito mencionado no caput, quando o responsável for agente público, o qual deverá ser encaminhado à autoridade competente para fins de instauração de Tomada de Contas Especial - TCE.
+
+Artigo 668-W. A inclusão do nº do CPF do responsável no Cadin deverá ser processada somente após 15 (quinze) dias, contados a partir do primeiro dia útil subsequente ao vencimento do crédito devido ao INSS.
+Parágrafo 1º Somente deverá ser enviado à Setorial Contábil, para fins de registro no Cadin, o crédito vencido cujos valores sejam iguais ou superiores a R$ 1.000,00 (um mil reais), conforme Portaria nº 1.495 PRES/INSS, de 28 de junho de 2013, ou ato que venha a lhe suceder.
+Parágrafo 2º O disposto no parágrafo 1º não se aplica quando constatada a existência de outros créditos devidos ao INSS em nome do mesmo devedor e a soma da dívida exceder o valor indicado.
+Parágrafo 3º Após a inclusão do registro a Setorial Contábil deverá disponibilizar o respectivo comprovante, que será juntado ao respectivo procedimento de cobrança administrativa.
+Parágrafo 4º Cada devedor deverá ser registrado uma única vez, por órgão credor, neste caso, o INSS.
+Parágrafo 5º Caso o registro do nº do CPF do devedor já conste na base de dados do Cadin, deverá ser juntado ao procedimento de cobrança administrativa o comprovante de inclusão, com a devida justificativa do registro anterior.
+Parágrafo 6º A exclusão do registro do nº do CPF do devedor no Cadin ocorrerá nas seguintes situações:
+I - quitação integral do crédito devido ao INSS;
+II - prescrição da ação de cobrança;
+III - decisão administrativa recursal definitiva favorável ao devedor; ou
+IV - decisão judicial transitada em julgado.
+Parágrafo 7º A suspensão do registro do nº do CPF do devedor no Cadin ocorrerá nas seguintes hipóteses:
+I - ajuizamento de ação com o objetivo de discutir a natureza da obrigação ou o seu valor, com o oferecimento de garantia idônea e suficiente ao juízo, na forma da lei;
+II - adesão às modalidades disponíveis de pagamento do crédito devido ao INSS;
+III - quando suspensa a exigibilidade do crédito devido ao INSS, objeto do registro, nos termos da lei;
+IV - decisão administrativa; e
+V - decisão judicial sem trânsito em julgado.
+Parágrafo 8º Em qualquer caso, a comunicação à Setorial Contábil para fins de suspensão ou exclusão deverá ser realizada imediatamente, após verificadas as condições que a autorizem.

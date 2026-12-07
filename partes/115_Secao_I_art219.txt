@@ -1,0 +1,21 @@
+Parte 115. LIVRO II. DOS BENEFÍCIOS E SERVIÇOS. TÍTULO I. DAS DISPOSIÇÕES GERAIS RELATIVAS AOS BENEFÍCIOS. CAPÍTULO III. DO CÁLCULO DO VALOR DO BENEFÍCIO. Seção I. Disposições Gerais.
+
+Artigo 219. Para fins de cálculo do valor de benefício, deverá ser identificado o período básico de cálculo - PBC, o salário do benefício -SB e a renda mensal inicial -RMI.
+Parágrafo 1º O PBC e o SB não são aplicados aos benefícios de pensão por morte, auxílio-reclusão, salário-maternidade, salário família, bem como aos demais benefícios de legislação especial, sendo calculado apenas a RMI desses benefícios.
+Parágrafo 2º O PBC é constituído de todo o período contributivo utilizado para base do SB.
+Parágrafo 3º O SB é o valor básico utilizado para cálculo da RMI, considerando o PBC apurado.
+Parágrafo 4º Com exceção dos benefícios citados no parágrafo 1º, o cálculo da RMI representará um coeficiente a ser aplicado ao salário de benefício.
+
+Seção II. Do Período Básico de Cálculo.
+
+Artigo 220. Considera-se período contributivo:
+I - para o empregado, empregado doméstico, contribuinte individual prestador de serviços à pessoa jurídica a partir da competência abril de 2003 e trabalhador avulso: o conjunto de competências em que houve ou deveria ter havido contribuição em razão do exercício de atividade remunerada sujeita à filiação obrigatória ao regime de que trata o RPS; ou
+II - para os demais segurados, inclusive o facultativo: o conjunto de meses de efetiva contribuição ao RGPS.
+Parágrafo 1º Para fins de cômputo de competência ou contribuição, deverá ser observado o disposto no art. 19-E e no parágrafo 22-A do art. 32, ambos do RPS.
+Parágrafo 2º Para fins de concessão da aposentadoria híbrida, prevista no art. 257, o período de exercício de atividade como segurado especial, ainda que não recolha facultativamente, é considerado contributivo.
+
+Artigo 221. Considera-se Período Básico de Cálculo:
+I - para os filiados ao RGPS a partir de 29 de novembro de 1999, data da publicação da Lei nº 9.876, de 1999, todo o período contributivo;
+II - para os filiados ao RGPS até 28 de novembro de 1999, véspera da publicação da Lei nº 9.876, de 1999:
+a) todas as contribuições a partir de julho de 1994 ou desde o início da contribuição, se posterior àquela competência, caso tenham implementado as condições para a concessão do benefício após 28 de novembro de 1999;
+b) os últimos 36 (trinta e seis) salários de contribuição, apurados em período não superior a 48 (quarenta e oito) meses imediatamente anteriores àquela data, caso tenham implementado todas as condições para a concessão do benefício até 28 de novembro de 1999.

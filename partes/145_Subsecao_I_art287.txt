@@ -1,0 +1,22 @@
+Parte 145. Continuação. Subseção I. Das Disposições Gerais.
+
+Artigo 287. São consideradas atividades especiais, conforme definido no Anexo IV do RPS, a exposição a agentes prejudiciais à saúde, em concentração, intensidade e tempo de exposição que ultrapassem os limites de tolerância estabelecidos segundo critérios quantitativos, ou que, dependendo do agente, torne a efetiva exposição em condição especial prejudicial à saúde, segundo critérios de avaliação qualitativa.
+Parágrafo 1º A análise da atividade especial de que trata o caput poderá ser feita:
+I - mediante análise administrativa da conformidade do formulário de atividade especial; ou
+II - pela Perícia Médica Federal quando não for possível a análise administrativa da conformidade do formulário de atividade especial.
+Parágrafo 1º-A. A efetiva exposição a agente prejudicial à saúde configura-se quando, mesmo após a adoção das medidas de controle previstas na legislação trabalhista, a nocividade não for eliminada ou neutralizada, assim entendidos:
+I - eliminação - a adoção de medidas de controle que efetivamente impossibilitem a exposição ao agente prejudicial à saúde no ambiente de trabalho; e
+II - neutralização - a adoção de medidas de controle que reduzam a intensidade, a concentração ou a dose do agente prejudicial à saúde ao limite de tolerância previsto no RPS ou, na sua ausência, na legislação trabalhista.
+Parágrafo 2º Para requerimentos a partir de 17 de outubro de 2013, data da publicação do Decreto nº 8.123, de 16 de outubro de 2013, poderão ser considerados os agentes prejudiciais à saúde reconhecidamente cancerígenos em humanos, aqueles listados pelo Ministério do Trabalho e Previdência, desde que constem no Anexo IV do RPS.
+Parágrafo 3º Os agentes prejudiciais à saúde não arrolados no Anexo IV do RPS não serão considerados para fins de caracterização de período exercido em condições especiais, mesmo que constem na lista referida no parágrafo anterior.
+Parágrafo 4º Sem prejuízo do disposto no parágrafo 3º, as atividades constantes no Anexo IV do RPS são exaustivas, ressalvadas as exclusivamente relacionadas aos agentes nocivos químicos, que são exemplificativas, observado, nesse caso, a obrigatória relação com os agentes prejudiciais no Anexo IV do RPS.
+Parágrafo 5º O exercício de funções de chefe, gerente, supervisor ou outra atividade equivalente e servente, desde que observada a exposição a agentes prejudiciais à saúde químicos, físicos, biológicos ou associação de agentes, não impede o reconhecimento de enquadramento do tempo de serviço exercido em condições especiais.
+Parágrafo 6º Para períodos trabalhados anteriores ao Anexo IV do RPS, ou seja, 5 de março de 1997, data da publicação do Decreto nº 2.172, são válidos os enquadramentos realizados com fundamento nos Quadros Anexos aos Decretos nº 53.831, de 1964 e Decreto nº 83.080, de 1979, no que couber.
+
+Subseção II. Da Metodologia e Procedimentos de Avaliação Ambiental.
+
+Artigo 288. Os procedimentos técnicos de avaliação ambiental, ressalvadas as disposições em contrário, deverão considerar:
+I - a metodologia e os procedimentos de avaliação dos agentes prejudiciais à saúde estabelecidos pelas Normas de Higiene Ocupacional - NHO da FUNDACENTRO; e
+II - os limites de tolerância estabelecidos no Anexo IV do Decreto nº 3.048, de 1999 ou na sua ausência, na NR-15, do MTP.
+Parágrafo 1º Para o agente químico benzeno, também deverão ser observados a metodologia e os procedimentos de avaliação ambiental dispostos nas Instruções Normativas MTE/SSST nº 1 e 2, de 20 de dezembro de 1995.
+Parágrafo 2º O Ministério do Trabalho e Previdência definirá as instituições que deverão estabelecer as metodologias e procedimentos de avaliação ambiental não contempladas pelas NHO da FUNDACENTRO.

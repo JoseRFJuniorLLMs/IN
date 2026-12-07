@@ -1,0 +1,16 @@
+Parte 147. Continuação. Subseção IV. Do Agente prejudicial à saúde Ruído.
+
+Artigo 292. A exposição ocupacional a ruído dará ensejo à caracterização de atividade especial quando os níveis de pressão sonora estiverem acima de 80 (oitenta) dB (A), 90 (noventa) dB (A) ou 85 (oitenta e cinco) dB (A), conforme o caso, observado o seguinte:
+I - até 5 de março de 1997, véspera da publicação do Decreto nº 2.172, de 1997, será efetuado o enquadramento de atividade especial quando a exposição for superior a 80 (oitenta) dB (A), devendo constar no formulário o valor resultante da medição;
+II - de 6 de março de 1997, data da publicação do Decreto nº 2.172, de 1997, até 18 de novembro de 2003, véspera da publicação do Decreto nº 4.882, de 18 de novembro de 2003, será efetuado o enquadramento de atividade especial quando a exposição for superior a 90 (noventa) dB (A), devendo constar no formulário o valor resultante da medição;
+III - de 19 de novembro de 2003, data da publicação do Decreto nº 4.882, de 2003, a 31 de dezembro de 2003, prazo estabelecido pela Instrução Normativa nº 99 INSS/DC, de 2003, será efetuado o enquadramento de atividade especial quando a exposição for superior a 85 (oitenta e cinco) dB (A), devendo constar no formulário o valor resultante da medição, sendo facultado à empresa a utilização do Nível de Exposição Normalizado – NEN da NHO-01 da FUNDACENTRO; e
+IV - a partir de 1º de janeiro de 2004, prazo estabelecido pela Instrução Normativa nº 99 INSS/DC, de 2003, será efetuado o enquadramento quando o NEN situar-se acima de 85 (oitenta e cinco) dB (A), conforme NHO-01 da FUNDACENTRO, aplicando:
+a) os limites de tolerância definidos no Quadro do Anexo I da NR-15 do MTE; e
+b) as metodologias e os procedimentos de avaliação ambiental definidos nas NHO-01 da FUNDACENTRO.
+Parágrafo 1º Tanto na utilização facultativa disposta no inciso III, quanto na ocorrência do inciso IV, caso não conste expressamente a informação da utilização do NEN, poderá ser aceita a menção à NHO-01 desde que a documentação comprobatória da atividade especial indique que a medição do ruído refere-se a uma jornada diária de 8 (oito) horas.
+Parágrafo 2º Para períodos laborados até 2 de dezembro de 1998 com exposição ao agente prejudicial à saúde ruído, se informados no formulário de atividade especial valores múltiplos de intensidade para um único período, caberá:
+I - o enquadramento do período, se todos os valores estiverem acima do limite de tolerância, desde que atendidos os demais requisitos legais;
+II - o não enquadramento do período, se todos os valores estiverem abaixo do limite de tolerância; ou
+III - o envio à análise da Perícia Médica Federal, se houver valores acima e abaixo do limite de tolerância exigido para enquadramento do respectivo período, desde que apresentados o histograma ou a memória de cálculo.
+
+Subseção V. Do Agente prejudicial à saúde Temperaturas Anormais.

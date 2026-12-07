@@ -1,0 +1,20 @@
+Parte 71. Continuação. Seção XVI. Do ajuste de guia de recolhimento do contribuinte individual, empregado doméstico, segurado facultativo e segurado especial que contribui facultativamente.
+
+Artigo 119. Entende-se por ajuste de guia, as operações de inclusão, alteração, exclusão, transferência ou desmembramento de recolhimentos a serem realizadas em sistema próprio, a fim de corrigir no CNIS as informações divergentes dos comprovantes de recolhimentos apresentados pelo contribuinte individual, empregado doméstico, facultativo e segurado especial que contribui facultativamente, sendo que:
+I - inclusão é a operação a ser realizada para inserir contribuições que não existem no extrato de contribuições do segurado e nem na Área Disponível para Acerto - ADA, mas que são comprovadas por documentos próprios de arrecadação, sendo permitida a inserção de contribuições efetivadas em Guias de Recolhimento (GR, GR1 e GR2), carnês de contribuição, Guias de Recolhimento de Contribuinte Individual (GRCI), Guias de Recolhimento da Previdência Social (GRPS 3) ou constante em microficha;
+II - alteração é a operação a ser realizada para o mesmo NIT, a fim de corrigir as informações constantes no extrato de contribuições do segurado, que estão divergentes das comprovadas em documento próprio de arrecadação, ou decorrentes de erro de preenchimento do mesmo, sendo permitido, nessa situação, alterar competência, data de pagamento, valor autenticado, valor de contribuição e código de pagamento, desde que obedecidos os critérios definidos;
+III - exclusão é a operação a ser realizada para excluir contribuições, quando estas forem incluídas indevidamente por fraude ou erro administrativo e não for possível desfazer a operação de inclusão;
+IV - transferência é a operação a ser realizada:
+a) de um NIT para outro, em razão de recolhimento em:
+1. NIT de terceiro;
+2. NIT indeterminado; ou
+3. NIT pertencente à faixa crítica;
+b) de um NIT para a ADA, a pedido do contribuinte, quando algum recolhimento constar indevidamente em seu extrato de contribuições ou a pedido dos órgãos de controle;
+c) de um NIT para o CNPJ ou o CEI, em razão de recolhimento efetuado indevidamente no NIT; e
+d) da ADA para o NIT ou CNPJ/CEI, em razão de recolhimento constante no “banco de inválidos”;
+V - desmembramento é a operação a ser realizada para distribuição de valores recolhidos de forma consolidada em uma só competência ou nos recolhimentos trimestrais, que não foram desmembrados automaticamente para as demais competências incluídas no recolhimento, sendo que:
+a) os recolhimentos devem ser comprovados em documento próprio de arrecadação; e
+b) o desmembramento é permitido para contribuições efetivadas em Guias de Recolhimento (GR, GR1 e GR2), carnês de contribuição, Guias de Recolhimento de Contribuinte Individual (GRCI), Guias de Recolhimento da Previdência Social (GRPS 3) e Guia da Previdência Social (GPS).
+Parágrafo 1º O código de pagamento deverá ser alterado sempre que houver alteração da filiação e inscrição, observadas as condições previstas nesta Instrução Normativa.
+Parágrafo 2º Nos recolhimentos efetuados pelo filiado de forma indevida ou quando não comprovada a atividade como segurado obrigatório, caberá a convalidação desses para o código de segurado facultativo, observada a tempestividade dos recolhimentos e a concordância expressa do segurado, observado o disposto no parágrafo 5º do art. 107.
+Parágrafo 3º Considerando que os dados constantes do CNIS relativos a contribuições valem como tempo de contribuição e prova de filiação à Previdência Social, os recolhimentos constantes em microfichas, a partir de abril de 1973 para os (segurados) empregados domésticos e, a partir de setembro de 1973 para os (segurados) autônomos, equiparados a autônomo e empresário, poderão ser incluídos a pedido do filiado, observando-se a titularidade do NIT, bem como os procedimentos definidos em manuais.

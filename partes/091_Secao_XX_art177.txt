@@ -1,0 +1,40 @@
+Parte 91. Continuação. Seção XX. Das Informações de Registros Civis.
+
+Artigo 177. O Titular do Cartório de Registro Civil de Pessoas Naturais remeterá ao INSS, em até 1 (um) dia útil, pelo Sistema Nacional de Informações de Registro Civil - SIRC ou por outro meio que venha substituí-lo, as informações constantes dos registros de nascimento, natimorto, casamento e óbito, bem como as averbações, anotações e retificações registradas na serventia.
+Parágrafo 1º Para os Municípios que não dispõem de provedor de conexão à internet ou de qualquer meio de acesso à internet, fica autorizada a remessa das informações relacionadas no caput em até 5 (cinco) dias úteis pelo SIRC ou por outro meio que venha substituí-lo.
+Parágrafo 2º A comprovação da condição prevista no parágrafo 1º deverá ser feita pela serventia por meio de documentação encaminhada ao INSS.
+Parágrafo 3º Para os registros de nascimento constarão das informações, obrigatoriamente, o nome, a inscrição no CPF, o sexo, a data e o local de nascimento do registrado, bem como o nome completo, o sexo, a data e o local de nascimento e a inscrição no CPF da filiação.
+Parágrafo 4º Para os registros de natimorto, constarão as informações:
+I - obrigatória para filiação: nome completo, sexo, data e local de nascimento e a inscrição no CPF;
+II - quando disponíveis para o registrado: nome completo, sexo, data e local de nascimento.
+Parágrafo 5º Para os registros de casamento e de óbito, constarão das informações, obrigatoriamente, nome, inscrição no CPF, sexo, data e local de nascimento dos registrados, bem como, acaso disponíveis, os seguintes dados:
+I - PIS ou PASEP;
+II - NIT;
+III - número de benefício previdenciário ou assistencial, se a pessoa falecida for titular de qualquer benefício pago pelo INSS;
+IV - número de registro da Carteira de Identidade e respectivo órgão emissor;
+V - número do título de eleitor;
+VI - número e série da Carteira de Trabalho e Previdência Social (CTPS).
+Parágrafo 6º Para efeito do disposto no caput, devem ser informadas as averbações, anotações e retificações ao SIRC, independente da data da lavratura do registro.
+Parágrafo 7º As averbações enviadas ao SIRC pelos Cartórios de Registro Civil de Pessoas Naturais deverão ser relativas a atos que modifiquem a vida civil, sendo assim elencados:
+I - quanto a nascimento:
+a) reconhecimento de filiação;
+b) alteração de nome ou sobrenome do registrado;
+c) alteração de nome ou sobrenome paterno ou materno;
+d) cancelamento do registro;
+e) filiação socioafetiva;
+f) anotação de CPF;
+g) destituição e suspensão do poder familiar ou exclusão da maternidade ou paternidade;
+h) concessão de guarda e tutela; e
+i) adoção, a qual será informada como averbação de cancelamento apenas para indicar a invalidade da certidão, mas sem mencionar qualquer termo relativo à adoção, por esta ser sigilosa;
+II - quanto ao casamento:
+a) divórcio e separação;
+b) anulação, nulidade ou cancelamento;
+c) conversão de separação em divórcio;
+d) alteração de regime de bens;
+e) restabelecimento de sociedade conjugal; e
+f) anotação de CPF;
+III - quanto ao óbito e natimorto:
+a) cancelamento do registro; e
+b) anotação de CPF.
+Parágrafo 8º Nos casos de averbações sigilosas, não se tratando de adoção, o Titular do Cartório de Registro Civil de Pessoas Naturais ou o responsável interino designado deverá selecionar a opção “Outros” para o campo “Motivo”, no SIRC, e, no campo “Complemento”, informar que se trata de conteúdo sigiloso.
+Parágrafo 9º As anotações são realizadas em registros subsequentes como forma de atualização da vida civil do cidadão, devendo ser enviado ao SIRC o registro em que foi anotado o óbito ou o casamento.

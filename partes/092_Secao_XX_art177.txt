@@ -1,0 +1,16 @@
+Parte 92. Continuação. Seção XX. Das Informações de Registros Civis.
+
+Parágrafo 10. Retificação é o ato de corrigir erro presente no registro, como os de grafia ou de fácil evidência e comprovação, devendo ser informada a correção ao SIRC, bem como alterado o campo que foi objeto da retificação.
+Parágrafo 11. No caso de não haver sido registrado nenhum nascimento, natimorto, casamento, óbito ou averbações, anotações e retificações no mês, deverá o Titular do Cartório de Registro Civil de Pessoas Naturais encaminhar, por meio do SIRC ou por outro meio que venha substituí-lo, a Declaração de Inexistência de Informações de Registro até o 5º (quinto) dia útil do mês subsequente.
+Parágrafo 12. Havendo calamidade pública declarada para o Município onde está localizada a serventia, o prazo previsto no caput poderá ser prorrogado.
+Parágrafo 13. Para efeito do disposto no caput, considera-se dia não útil sábados, domingos e feriados nacionais, estaduais e municipais.
+Parágrafo 14. São de responsabilidade do Titular do Cartório de Registro Civil de Pessoas Naturais as informações prestadas ao INSS.
+Parágrafo 15. O novo Titular do Cartório de Registro Civil de Pessoas Naturais ou o responsável interino designado pela CorregedoriaGeral de Justiça do Tribunal dos Estados ou do Distrito Federal, caso necessário, promoverá a retificação, a complementação ou o envio do dado faltante, incorreto ou omisso, ainda que relativo a período anterior à sua designação como responsável pela serventia.
+Parágrafo 16. O descumprimento de qualquer obrigação imposta neste artigo, bem como o envio de informações inexatas, sujeitará o Titular do Cartório de Registro Civil, além de outras penalidades, à multa prevista no art. 92 da Lei nº 8.212, de 24 de julho de 1991, e a ação regressiva proposta pelo INSS, em razão dos danos sofridos.
+Parágrafo 17. As disposições acerca dos procedimentos relativos à aplicação da multa serão estabelecidas pelo INSS em ato normativo próprio.
+Parágrafo 18. Nos casos em que a data de óbito for desconhecida pelo Cartório de Registro Civil de Pessoas Naturais, o SIRC encaminhará a data de lavratura da certidão de óbito ao Sistema Único de Benefícios - SUB.
+
+Artigo 177-A Na hipótese de apresentação de certidão de nascimento e/ou óbito com dados incompletos quando do requerimento de benefícios deverá ser adotado o seguinte procedimento:
+I - no caso de certidão de nascimento em que conste, pelo menos, o ano de nascimento do filiado, considera-se para fins de registro administrativo a data de nascimento como sendo o último dia do ano e, caso contenha o mês e o ano, mas não o dia, considera-se para fins de registro administrativo o último dia daquele mês;
+II - no caso de certidão de óbito em que não conste a data do evento, considerar-se-á como data do óbito a data da lavratura da Certidão; e
+III - aplica-se o disposto no inciso I para o caso de certidão de óbito em que a data do evento esteja incompleta.

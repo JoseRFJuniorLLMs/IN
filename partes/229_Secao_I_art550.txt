@@ -1,0 +1,25 @@
+Parte 229. LIVRO IV. DO PROCESSO ADMINISTRATIVO PREVIDENCIÁRIO. TÍTULO I. DAS DISPOSIÇÕES GERAIS. CAPÍTULO IV. DA FASE INICIAL. Seção I. Das disposições gerais.
+
+Artigo 550. A fase inicial do processo administrativo previdenciário compreende o requerimento do interessado ou a identificação, pelo INSS, de ato ou fato que tenha reflexos sobre a área de benefícios e serviços.
+Parágrafo 1º O requerimento só será efetivado após a identificação do cidadão por qualquer documento ou meio válido para esse fim, na forma do art. 525.
+Parágrafo 2º Qualquer que seja o canal para requerimento disponibilizado pelo INSS, será considerada como DER a data de solicitação do correspondente benefício ou serviço.
+
+Artigo 551. O requerimento de benefícios e serviços deverá ser solicitado pelos canais de atendimento do INSS previstos na Carta de Serviços ao Usuário do INSS.
+Parágrafo único. O requerimento formulado será processado de forma eletrônica em todas as fases do processo administrativo, ressalvados os atos que exijam a presença do requerente.
+
+Artigo 552. A apresentação de documentação incompleta não constitui motivo para recusa do requerimento do benefício ou serviço, ainda que, preliminarmente, se constate que o interessado não faz jus ao benefício ou serviço, sendo obrigatória a protocolização de todos os pedidos administrativos.
+Parágrafo 1º Na hipótese de que trata o caput, deverá o INSS proferir decisão administrativa, com ou sem análise do mérito, em todos os pedidos administrativos formulados, cabendo ao servidor observar o disposto no art. 566.
+Parágrafo 2º Caso o requerimento apresentado não seja o formalmente adequado para a finalidade pretendida pelo requerente, deve-se observar a possibilidade de aproveitamento do ato com outro serviço compatível, desde que observados os requisitos do ato adequado.
+
+Seção II. Da formalização do processo eletrônico.
+
+Artigo 553. A formalização do requerimento eletrônico ocorre com a manifestação de vontade do usuário pelos canais remotos, mediante o uso de login e senha ou confirmação de dados pessoais, sendo dispensada a apresentação de requerimento assinado em meio físico.
+Parágrafo único. A formalização do requerimento eletrônico se dará mediante tarefa registrada no Portal de Atendimento.
+
+Artigo 554. O servidor responsável pela análise dos pedidos dos benefícios motivará suas decisões e responderá pessoalmente apenas na hipótese de dolo ou erro grosseiro.
+Parágrafo único. Entende-se como:
+I - dolo: a conduta motivada pela vontade livre e consciente na prática de conduta contrária às normas vigentes em benefício próprio ou de outrem; e
+II - erro grosseiro: após avaliação do caso concreto, a conduta culposa do agente previdenciário que, de maneira negligente, imprudente ou imperita, gravemente deixou de observar o ato com zelo mínimo.
+
+Artigo 555. A formalização do processo eletrônico oriundo de reconhecimento automático será o resultado das integrações, consultas, despachos e comunicados gerados pelos sistemas responsáveis pelos respectivos processos.
+Parágrafo único. Os requerimentos posteriores, que tenham por motivação a decisão dos processos automatizados, seguirão seus fluxos específicos, não sendo obrigatório seu atendimento por processo automatizado.

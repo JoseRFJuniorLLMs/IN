@@ -1,0 +1,19 @@
+Parte 13. Continuação. Seção IX. Do eSocial ou do Sistema que venha substituí-lo, do Simples Doméstico, da Carteira de Trabalho Digital, do Registro Eletrônico de Empregado, do Registro do Trabalhador sem Vínculo de Emprego/Estatutário - TSVE, da Folha de Pagamento e do Recibo Eletrônico.
+
+Artigo 39. O Simples Doméstico, regime unificado de pagamento de tributos, de contribuições e dos demais encargos do empregador doméstico, foi instituído pela Lei Complementar nº 150, de 1º de junho de 2015, sendo que a inscrição do empregador e a entrada única de dados cadastrais e de informações trabalhistas, previdenciárias e fiscais passaram a ser realizadas mediante registros eletrônicos no eSocial, a partir de 1º de outubro de 2015, quando da regulamentação desse regime.
+
+Artigo 40. A Carteira de Trabalho Digital foi instituída pela Lei nº 13.874, de 2019, e a partir da obrigatoriedade do uso do eSocial, os eventos eletrônicos gerados por esse sistema, relativos ao contrato de trabalho de empregado, inclusive doméstico, serão incorporados ao CNIS e à referida Carteira, respeitados os critérios dispostos na Seção IV deste Capítulo.
+Parágrafo 1º Além dos vínculos oriundos dos eventos eletrônicos gerados pelo eSocial, a Carteira de Trabalho Digital poderá apresentar vínculos anteriores à sua instituição, provenientes de dados existentes no CNIS.
+Parágrafo 2º As informações que compõem a Carteira de Trabalho Digital correspondem àquelas constantes no CNIS, portanto, se tais informações estiverem pendentes ou com marcação de extemporaneidade, devem ser comprovadas de acordo com os procedimentos dispostos nesta Instrução Normativa.
+Parágrafo 3º A instituição da Carteira de Trabalho Digital ocorre na forma estabelecida pelo Ministério do Trabalho e Previdência.
+
+Artigo 41. Conforme previsto no art. 41 da CLT, o empregador deve efetuar o registro dos respectivos empregados, podendo adotar livros, fichas ou sistema eletrônico.
+Parágrafo único. Na hipótese do empregador optar pela utilização de sistema de registro eletrônico de empregados fica obrigatório o uso do eSocial, conforme disposto no art. 16 da Portaria MTP nº 671, de 8 de novembro de 2021, vedados outros meios de registro.
+
+Artigo 42. As informações prestadas no eSocial pelo empregador, na forma da legislação trabalhista específica, em relação ao registro contratual do empregado, inclusive doméstico, deverão constar no CNIS, e, por consequência, na Carteira de Trabalho Digital do empregado, inclusive doméstico.
+
+Artigo 43. As informações prestadas no eSocial pelo OGMO ou sindicato, na forma da legislação trabalhista específica, em relação ao cadastro do trabalhador avulso e informações relativas às remunerações auferidas, deverão constar no CNIS.
+
+Artigo 44. As informações prestadas no eSocial pela empresa contratante ou cooperativa tem prazo, na forma da legislação trabalhista específica, em relação às informações relativas às remunerações auferidas, e deverão constar no CNIS.
+
+Seção X. Do empregado.

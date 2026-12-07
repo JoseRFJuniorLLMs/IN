@@ -1,0 +1,20 @@
+Parte 21. Continuação. Subseção I. Das providências e da comprovação relativas a vínculo e remuneração do empregado.
+
+Artigo 50. A partir da substituição da GFIP pelo eSocial, conforme cronograma de implantação previsto em ato específico, será considerada pelo INSS a remuneração de empregado, urbano ou rural, inclusive aquele com contrato de trabalho intermitente, informada pelo empregador mediante registro de evento eletrônico no eSocial.
+Parágrafo 1º Observado o disposto nas Seções IV e X deste Capítulo, nos casos em que o empregado identificar que não consta remuneração no CNIS ou que este apresenta remuneração informada pelo empregador com dado divergente da situação fática, a comprovação da efetiva remuneração junto ao INSS, para fins de atualização do CNIS, far-se-á por:
+I - contracheque ou recibo de pagamento emitido pelo eSocial, contemporâneo ao período que se pretende comprovar, que deverá conter, além dos dados relativos às parcelas de remunerações:
+a) identificação do empregador e do empregado;
+b) competência ou período a que se refere o documento; e
+c) número do recibo eletrônico emitido pelo eSocial.
+II - rol de documentos disposto no art. 19-B do RPS.
+Parágrafo 2º Os documentos elencados no inciso II devem formar convicção quanto à competência ou período que se pretende comprovar, remuneração auferida, bem como serem contemporâneos aos fatos a serem comprovados.
+Parágrafo 3º Caso não conste o número do recibo eletrônico emitido pelo eSocial no contracheque ou recibo de pagamento, conforme previsto na alínea "c" do inciso I do parágrafo 1º, o empregado deverá apresentar, juntamente com o documento, comprovante contendo o número do recibo eletrônico emitido pelo eSocial, acompanhado de declaração, com a devida assinatura e identificação do responsável pelas informações, podendo ser utilizado o modelo "Declaração de Confirmação do Envio de Dados Trabalhistas e Previdenciários pelo eSocial e Informação dos Números dos Recibos Eletrônicos" constante do Anexo II, para fins de solicitação junto ao INSS, para que tome providências quanto à disponibilização das informações correspondentes, provenientes do eSocial, no CNIS.
+Parágrafo 4º A partir da substituição da GFIP pelo eSocial, as anotações contratuais salariais em CTPS em meio físico, ou aquelas constantes em Carteira de Trabalho Digital, não são hábeis para comprovar a remuneração inexistente ou divergente no CNIS, com base no previsto neste artigo e no art. 40.
+
+Artigo 51. Observado o disposto nas Seções IV e X deste Capítulo, a comprovação junto ao INSS, para fins de atualização do CNIS, da remuneração relativa ao vínculo do empregado, urbano ou rural, inclusive aquele com contrato de trabalho intermitente, anterior à substituição da GFIP pelo eSocial, conforme cronograma de implantação previsto em ato específico, far-se-á por um dos seguintes documentos em meio físico:
+I - ficha financeira;
+II - anotações contemporâneas acerca das alterações de remuneração constantes da CP ou da CTPS, realizadas até a data da instituição da Carteira de Trabalho Digital, que poderão ser utilizadas apenas com anuência do filiado; ou
+III - original ou cópia autenticada da folha do Livro de Registro de Empregados ou da Ficha de Registro de Empregados em meio físico, contendo anotações do nome do filiado e das remunerações, acompanhada de declaração fornecida pela empresa, devidamente assinada e identificada por seu responsável, sendo que as remunerações poderão ser utilizadas apenas com anuência do filiado.
+IV - contracheque ou recibo de pagamento, contemporâneo ao período que se pretende comprovar, que deverá conter, além dos dados relativos às parcelas de remunerações:
+a) identificação do empregador e do empregado; e
+b) competência ou período a que se refere o documento.

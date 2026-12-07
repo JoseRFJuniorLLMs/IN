@@ -1,0 +1,22 @@
+Parte 118. Continuação. Seção II. Do Período Básico de Cálculo.
+
+Artigo 224. Havendo recebimento de benefícios por incapacidade no período contributivo, inclusive na modalidade acidentária, os períodos de recebimento deste benefício são considerados como salários de contribuição para fins de formação do PBC, desde que intercalado entre atividades.
+Parágrafo 1º Para fins de aplicação do disposto no caput, deverá ser considerado o salário de benefício que serviu de base para o cálculo da renda mensal, reajustado nas mesmas épocas e nas mesmas bases dos benefícios em geral, não podendo ser inferior ao salário mínimo nem superior ao limite máximo do salário de contribuição.
+Parágrafo 2º Se após a cessação de benefício por incapacidade não houver retorno à atividade ou contribuição, e havendo novo requerimento de benefício, o salário de benefício daquele não poderá compor o período básico de cálculo deste.
+Parágrafo 3º Quando do início ou do término do período em beneficio, o segurado tiver recebido benefício e remuneração concomitantemente, será considerada, na fixação do salário de contribuição do mês em que ocorreu esse fato, a soma dos valores do salário de benefício e do salário de contribuição, respectivamente, proporcionais aos dias de benefício e aos dias trabalhados, respeitado o limite máximo do salário de contribuição.
+Parágrafo 4º Aplica-se o disposto no caput ao período em gozo de mensalidade de recuperação de que trata o art. 47 da Lei nº 8.213, de 1991.
+Parágrafo 5º O valor mensal do auxílio-acidente integrará o PBC para fins de apuração do salário de benefício de qualquer aposentadoria, nos termos do art. 31 da Lei nº 8.213 de 1991, o qual será somado ao salário de contribuição existente no PBC, observado o disposto nos parágrafos 6º e 7º.
+Parágrafo 6º Inexistindo período de atividade ou gozo de benefício por incapacidade dentro do PBC, o valor do auxílio-acidente não supre a falta do salário de contribuição.
+Parágrafo 7º Nas hipóteses em que houver permissão de acumulação do benefício de auxílio-acidente com aposentadoria, o valor mensal do auxílio-acidente não integrará o PBC da aposentadoria.
+
+Artigo 225. O salário de benefício do segurado que contribui em razão de atividades concomitantes será calculado com base na soma dos salários de contribuição das atividades exercidas no período básico de cálculo.
+Parágrafo 1º Em se tratando de DIB, ou, no caso dos benefícios por incapacidade, de DII, anterior a 18 de junho de 2019, data da publicação da Lei nº 13.846, deverá ser observada a múltipla atividade.
+Parágrafo 2º Para efeito do disposto no parágrafo 1º, será considerada múltipla atividade quando o segurado exercer atividades concomitantes dentro do PBC e não cumprir as condições exigidas ao benefício requerido em relação a cada atividade.
+
+Artigo 226. O índice de correção dos salários de contribuição utilizados no cálculo do salário de benefício é a variação integral do Índice Nacional de Preço ao Consumidor (INPC), referente ao período decorrido, a partir da primeira competência do salário de contribuição que compõe o PBC, até o mês anterior ao do início do benefício, de modo a preservar o seu valor real, conforme definido no art. 29-B da Lei nº 8.213, de 1991.
+
+Seção III. Do Salário de Benefício.
+
+Artigo 227. O salário de benefício é o valor básico utilizado para cálculo da renda mensal dos benefícios de prestação continuada, inclusive os regidos por normas especiais, exceto o salário-família, a pensão por morte, o salário-maternidade, o auxílio-acidente, o auxílio-reclusão e os demais benefícios de legislação especial.
+Parágrafo 1º Os benefícios do RGPS serão calculados com base no salário de benefício.
+Parágrafo 2º Para fins de apuração do salário de benefício, deve ser estabelecido o período básico de cálculo.

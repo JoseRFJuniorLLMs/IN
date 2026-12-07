@@ -1,0 +1,17 @@
+Parte 257. LIVRO V. DA MANUTENÇÃO DOS BENEFÍCIOS. CAPÍTULO VII. DOS DESCONTOS EM BENEFÍCIOS.
+
+Artigo 625. O INSS pode descontar da renda mensal do benefício:
+I - as contribuições devidas pelo segurado à Previdência Social, desde que não tenha havido decadência ou prescrição tributárias;
+II - pagamento administrativo ou judicial de benefício previdenciário ou assistencial indevido ou além do devido, inclusive na hipótese de cessação do benefício pela revogação de decisão judicial, devendo cada parcela corresponder, no máximo, a 30% (trinta por cento) do valor da renda mensal do benefício, podendo o percentual ser reduzido por ato normativo específico, e ser descontado em número de meses necessários à liquidação do débito;
+III - o Imposto de Renda Retido na Fonte - IRRF, observando-se que:
+a) para cálculo do desconto, em todas as situações, inclusive nos pagamentos acumulados e atrasados, aplicam-se a tabela e as disposições vigentes nas normas estabelecidas pela Secretaria Especial da Receita Federal do Brasil;
+b) na forma da Lei nº 9.250, de 26 de dezembro de 1995, são isentos de desconto do IRRF os valores a serem pagos aos beneficiários que estão em gozo de:
+1. auxílio por incapacidade temporária, auxílio-acidente, aposentadoria por invalidez incapacidade permanente decorrente de acidente em serviço; e
+2. benefícios concedidos a portadores de moléstia profissional, tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose anquilosante, nefropatia grave, estados avançados da doença de Paget (osteite deformante), contaminação por radiação, Síndrome da Imunodeficiência Adquirida, Fibrose cística (mucoviscidose), hepatopatia grave e Síndrome de Talidomida;
+c) a isenção dos beneficiários portadores das doenças citadas no item 2 da alínea “b” do inciso III do caput deverá ser comprovada mediante laudo pericial emitido por serviço médico oficial da União, dos Estados, do Distrito Federal e dos Municípios;
+d) conforme Parecer SEI nº 20/2018/CRJ/PGACET/PGFN-MF, emitido pela Procuradoria-Geral da Fazenda Nacional, nas situações em que o laudo médico oficial apresentar a fixação de validade, requisito imposto pela lei no caso de moléstias passíveis de controle (art. 30, parágrafo 1º, da Lei nº 9.250, de 1995), transcorrido o prazo de validade porventura existente no laudo pericial, o benefício da isenção será mantido, não cabendo à Fonte Pagadora qualquer ação de controle de limite sobre a isenção reconhecida;
+e) de acordo com o disposto no parágrafo 1º do art. 1º do Decreto nº 4.897, de 25 de novembro de 2003, também estão isentas as aposentadorias e pensões de anistiados;
+f) o desconto do IRRF não incidirá sobre as importâncias pagas, como o pecúlio, de que trata o art. 453;
+g) os benefícios mantidos no âmbito dos Acordos de Previdência Social estão sujeitos a regras do IRRF, por ocasião do efetivo crédito, obedecendo às instruções expedidas pela Secretaria Especial da Receita Federal do Brasil e aos Acordos Internacionais existentes com cada país, para evitar a bitributação e evasão fiscal; e
+h) nos casos de benefícios pagos por intermédio de empresas acordantes, o recolhimento de Imposto de Renda e a emissão do comprovante de rendimentos serão efetuados pela acordante, excetuando-se previsão expressa em contrário no Termo de Acordo;
+IV - os alimentos decorrentes de sentença judicial, conforme Seção II deste Capítulo;

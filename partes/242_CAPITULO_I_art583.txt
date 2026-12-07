@@ -1,0 +1,28 @@
+Parte 242. LIVRO IV. DO PROCESSO ADMINISTRATIVO PREVIDENCIÁRIO. TÍTULO III. DA FASE REVISIONAL. CAPÍTULO I. DAS DISPOSIÇÕES GERAIS.
+
+Artigo 583. A revisão é o procedimento administrativo utilizado para reavaliação dos atos praticados pelo INSS, podendo ser iniciada de ofício, a pedido do titular ou seu representante, por determinação judicial ou recursal, ou por determinação de órgãos de controle externo, observadas as disposições relativas à prescrição e decadência.
+Parágrafo 1º No caso de pedido de revisão de ato de indeferimento com a apresentação de novos elementos, o pedido será recepcionado como novo requerimento de benefício.
+Parágrafo 2º Pedido de revisão de decisão indeferitória confirmada pela última instância do CRPS ou por decisão judicial transitada em julgado não será apreciado, exceto se apresentados novos elementos, devendo ser observado o disposto no parágrafo 1º.
+
+Artigo 584. Em se tratando de revisões a pedido do titular ou seu representante, quando do processamento da primeira revisão, deverá ser analisado o objeto do pedido, bem como os demais critérios que embasaram a concessão.
+Parágrafo único. Nas revisões a pedido subsequentes, a análise deve ater-se ao objeto do pedido.
+
+Artigo 585. Para fins de análise da revisão, deverá ser observada a Data do Pedido da Revisão - DPR.
+Parágrafo 1º Nas revisões a pedido do interessado, a DPR deverá ser fixada na data do requerimento da revisão.
+Parágrafo 2º Nas revisões de ofício em sede de processo administrativo de apuração de irregularidade, a DPR deverá ser fixada na data do pedido de instauração do processo administrativo.
+Parágrafo 3º Nas revisões de ofício decorrentes de procedimentos internos, tais como auditagem de pagamento ou Compensação Previdenciária, a DPR deverá ser fixada na data do parecer técnico que determinou a revisão.
+
+Artigo 586. Os efeitos financeiros do processamento de revisão serão fixados na DPR.
+Parágrafo 1º Nas revisões a pedido do interessado ou de ofício, ressalvado o disposto no parágrafo 2º, não sendo identificado novo elemento, os efeitos financeiros serão fixados na DIP, observada a prescrição.
+Parágrafo 2º Nas revisões de ofício em sede de processo administrativo de apuração de irregularidade, caso seja identificado fraude ou má-fé, os efeitos financeiros serão fixados na DIP.
+
+Artigo 587. São novos elementos aqueles que provem:
+I - fato do qual o INSS não tinha ciência ou declarado inexistente pelo requerente até a decisão que motivou o pedido de revisão; e
+II - fato não comprovado pelo requerente após oportunizado prazo para tal pelo INSS.
+
+Artigo 588. A revisão que acarretar prejuízo ao beneficiário somente produzirá efeitos após a conclusão dos procedimentos que garantam o contraditório e a ampla defesa.
+
+Artigo 589. É vedada a transformação de aposentadoria por idade, tempo de contribuição e especial, em outra espécie, após o recebimento do primeiro pagamento do benefício ou do saque do respectivo FGTS ou do PIS.
+Parágrafo 1º Na hipótese de o segurado ter implementado todas as condições para mais de uma espécie de aposentadoria na data da entrada do requerimento e em não tendo sido lhe oferecido o direito de opção pelo melhor benefício, poderá solicitar revisão e alteração para espécie que lhe é mais vantajosa.
+Parágrafo 2º Na hipótese de pedido de revisão de benefício de aposentadoria por tempo de contribuição, ainda que com apresentação de novos elementos, restarem reconhecidos períodos de atividade do segurado como especial e, preenchido o direito à aposentadoria especial, caberá a alteração de espécie do benefício para especial.
+Parágrafo 3º No caso do parágrafo 2º, os efeitos financeiros serão fixados da DPR.

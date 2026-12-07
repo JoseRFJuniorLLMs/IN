@@ -1,0 +1,10 @@
+Parte 246. LIVRO IV. DO PROCESSO ADMINISTRATIVO PREVIDENCIÁRIO. TÍTULO IV. DAS DISPOSIÇÕES DIVERSAS RELATIVAS AO PROCESSO. CAPÍTULO II. DA CONTAGEM DE PRAZOS.
+
+Artigo 597. Todos os prazos previstos em relação aos pedidos de interesse dos segurados junto ao INSS são contados em dias corridos, a partir da data da cientificação, excluindo-se da contagem o dia do começo e incluindo-se o do vencimento.
+Parágrafo único. Será considerado prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em dia em que não houver expediente ou este for encerrado antes da hora normal.
+
+Artigo 598. Os atos processuais eletrônicos praticados por usuários externos consideram-se realizados na data e horário do seu envio ao sistema, de acordo com o horário de Brasília.
+
+Artigo 599. As notificações ou intimações eletrônicas são realizadas quando do acesso ao seu conteúdo pelo interessado ou pelo seu representante.
+Parágrafo 1º Transcorrido o prazo de 5 (cinco) dias da data da disponibilização da notificação ou intimação no ambiente de acesso destinado aos usuários do sistema, presume-se válida a notificação.
+Parágrafo 2º Quando o ato for praticado por meio eletrônico para atender prazo processual, serão considerados tempestivos os transmitidos integralmente até as 23hs59 (vinte e três horas e cinquenta e nove minutos) horas de seu último dia.

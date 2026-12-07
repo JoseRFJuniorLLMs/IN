@@ -1,0 +1,22 @@
+Parte 239. LIVRO IV. DO PROCESSO ADMINISTRATIVO PREVIDENCIÁRIO. TÍTULO I. DAS DISPOSIÇÕES GERAIS. CAPÍTULO VI. DA FASE DECISÓRIA.
+
+Artigo 574. A decisão administrativa, em qualquer hipótese, deverá conter despacho sucinto do objeto do requerimento administrativo, fundamentação com análise das provas constantes nos autos, bem como conclusão deferindo ou indeferindo o pedido formulado, sendo insuficiente a mera justificativa do indeferimento constante no sistema corporativo do INSS.
+Parágrafo 1º A motivação deve ser clara e coerente, indicando quais requisitos legais foram ou não atendidos, podendo fundamentar-se em decisões anteriores, bem como em notas técnicas e pareceres do órgão consultivo competente, os quais serão parte do processo se não estiverem disponíveis ao público e não forem de circulação restrita aos servidores do INSS.
+Parágrafo 2º Todos os requisitos legais necessários à análise do requerimento devem ser apreciados no momento da decisão, registrando-se no processo administrativo a avaliação individualizada de cada requisito legal.
+Parágrafo 3º Em se tratando de requerimento de atualização de CNIS, ainda que no âmbito de requerimento de benefício, o INSS deverá analisar todos os pedidos relativos à inclusão, alteração, ratificação ou exclusão das informações divergentes, extemporâneas ou insuficientes do CNIS, observado o disposto no art. 12.
+Parágrafo 4º Esgotado o prazo para o cumprimento da exigência sem que os documentos tenham sido apresentados, na forma do parágrafo 4º do art. 566, o processo será:
+I - decidido, no mérito, quando suficientes as informações nele constantes e nos sistemas informatizados do INSS para a habilitação do pedido; ou
+II - encerrado sem análise do mérito, por desistência do pedido, após decorridos trinta dias da ciência da referida exigência, quando:
+a) não for sanado vício de representação; ou
+b) não houver elementos suficientes para a habilitação do pedido.
+
+Artigo 575. O interessado será comunicado da decisão administrativa com a exposição dos motivos, a fundamentação legal e o prazo para protocolo de processo administrativo de recurso, quando houver.
+Parágrafo único. Sempre que a decisão gerar efeitos em relação a terceiros, o INSS deverá também comunicá-los e oferecer prazo para recurso.
+
+Artigo 576. Conclui-se o processo administrativo com a decisão administrativa, ressalvado o direito de o requerente solicitar recurso ou revisão nos prazos previstos nas normas vigentes.
+Parágrafo único. Constatado erro na decisão administrativa, deverá ser revisto de ofício o processo administrativo já concluído, para que se proceda ao deferimento do pedido devidamente fundamentado, observando-se a decadência e a prescrição, conforme o caso.
+
+Artigo 576-A. O interessado somente poderá apresentar novo requerimento referente à mesma espécie de benefício após a decisão do requerimento anterior e o decurso do prazo de trinta dias para interposição de recurso ordinário administrativo.
+Parágrafo único. A vedação prevista no caput não se aplica ao:
+I - pedido de revisão, que se submete às regras próprias previstas nesta Instrução Normativa; e
+II - benefício por incapacidade, hipótese em que se observam as regras previstas nos arts. 340 e 346.
